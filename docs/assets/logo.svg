@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Bildungsangebote-Register">
+  <style>
+    .badge { fill: #e3f3f5; stroke: #0e5566; stroke-width: 2.8; stroke-linejoin: round; }
+    .pages { fill: #ffffff; stroke: #0e5566; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .ball  { fill: #f5b83d; stroke: #0e5566; stroke-width: 1.5; }
+    .dot1  { fill: #ee7a5a; }
+    .dot2  { fill: #6cb86a; }
+    @media (prefers-reduced-motion: no-preference) {
+      .hop { animation: hop 4.8s ease-in-out infinite; transform-origin: center; }
+      .h2  { animation-delay: 1.6s; }
+      .h3  { animation-delay: 3.2s; }
+      @keyframes hop {
+        0%, 100% { transform: translateY(0); }
+        12%      { transform: translateY(-3px); }
+        24%      { transform: translateY(0); }
+      }
+    }
+  </style>
+  <!-- runde Plakette im Hintergrund -->
+  <rect class="badge" x="7" y="7" width="34" height="34" rx="11"/>
+  <!-- aufgeschlagenes Buch -->
+  <path class="pages" d="M12 24 C16 22.5 21 23.5 24 25.5 C27 23.5 32 22.5 36 24 V34.5 C32 33 27 34 24 36 C21 34 16 33 12 34.5 Z"/>
+  <path class="pages" d="M24 25.5 V36"/>
+  <!-- Ball und zwei Punkte: Bewegung, Kreativität, Lernen -->
+  <circle class="ball hop" cx="24" cy="16" r="4"/>
+  <circle class="dot1 hop h2" cx="16.5" cy="17.5" r="2"/>
+  <circle class="dot2 hop h3" cx="31.5" cy="17.5" r="2"/>
+</svg>

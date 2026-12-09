@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Education Offerings Register – Beat Hutter</title>
+  <meta name="description" content="Project presentation: a register of public and non-profit education offerings for children, young people and families in Zurich. A pipeline collects the offerings, AI structures them, editors approve them. An AI project by Beat Hutter.">
+  <link rel="alternate" hreflang="de" href="../">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="stylesheet" href="../style.css?v=20261208d">
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../assets/logo.svg" alt="" width="36" height="36"><span>Education Offerings <span class="wm-ai">Register</span></span></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a class="hide-sm" href="#application">Application</a>
+      <a class="hide-sm" href="#flow">Flow</a>
+      <a class="hide-sm" href="#principles">Principles</a>
+      <a class="hide-sm" href="#tech">Tech</a>
+      <a class="hide-sm" href="#about">About me</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="lang" href="../" hreflang="de" lang="de">DE</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" id="project">
+      <div class="hero-grid">
+      <div class="hero-text">
+      <p class="eyebrow">Project presentation · pilot in development · as of 8 Dec 2026</p>
+      <h1>A central register for education offerings</h1>
+      <p class="subline">All offerings for children and young people in one place. A pipeline collects them, AI puts them into shape, editors approve them.</p>
+      <p class="lead">Zurich has hundreds of offerings for children and young people: <strong>tutoring, career choice, music, sport, counselling, courses for parents</strong>. They come from the city and the canton, community centres, libraries, clubs and foundations. Each provider publishes on its own website, often as a PDF or inside a course booking system. <strong>There is no overview of all of them.</strong></p>
+      <p class="lead">This register brings the public and non-profit offerings together. Before every request the pipeline checks <strong>robots.txt</strong>, only processes changed content and uses <strong>language models sparingly</strong>. No new offering is published without <strong>human approval</strong>. Parents and young people then find it through a <strong>search in everyday language</strong>.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/BeatHutter/bildungsangebote-register" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Project on GitHub</a>
+        <a class="btn soft" href="https://www.linkedin.com/in/beat-hutter-2687414b/" target="_blank" rel="noopener"><svg class="in" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a>
+      </div>
+      </div>
+      <figure class="hero-art">
+        <img src="../assets/hero.webp" srcset="../assets/hero-1200.webp 1200w, ../assets/hero.webp 1536w" sizes="(max-width: 960px) 100vw, 620px" width="1536" height="1024" alt="Illustration: A friendly AI robot with an 'AI' badge places colourful offering cards with icons for football, music, books and painting on a city map, on a terrace above a city. Around it children play football, a teenager plays the guitar and a child reads with a parent." fetchpriority="high">
+      </figure>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><strong>400+ sources</strong><span>reviewed and each assigned a collection method</span></div>
+        <div class="kpi"><strong>6 domains</strong><span>from learning and tutoring to movement and sport, for ages 0 to 20</span></div>
+        <div class="kpi"><strong>8 collection methods</strong><span>from fixed adapters without AI to reading PDF programmes, 5 of them in use</span></div>
+        <div class="kpi"><strong>279 tests</strong><span>automated, for pipeline, editorial interface and website</span></div>
+      </div>
+    </section>
+
+    <section id="application">
+      <h2>Website and editorial interface: screenshots</h2>
+      <div class="demo">
+        <div class="demo-text">
+          <p>The <strong>website</strong> is for parents and young people. You search in plain language, for example "free football for 10-year-olds in Oerlikon", and see how the search understood the query: as filters for cost, age, domain and quarter, each of which can be removed. If you don't know what to look for, the four-question guide helps. The website needs no accounts and uses no tracking.</p>
+          <p>The <strong>editors</strong> see every offering that needs a review, together with the reason: new source, missing cost, missing location, possible duplicate. They correct fields, approve or reject. Whatever they change by hand stays locked. If the source later delivers a different value, it appears next to it as a suggestion.</p>
+          <p class="small">The screenshots show invented sample data.</p>
+        </div>
+        <figure class="shots">
+          <div class="shots-row">
+            <a class="shot shot-wide" href="../assets/website.webp" target="_blank" rel="noopener">
+              <img src="../assets/website.webp" width="1200" height="900" loading="lazy" alt="Website: everyday-language search with recognised filters and a list of matching offerings.">
+              <span class="shot-label">Website</span>
+            </a>
+            <a class="shot shot-wide" href="../assets/redaktion.webp" target="_blank" rel="noopener">
+              <img src="../assets/redaktion.webp" width="1200" height="900" loading="lazy" alt="Editorial interface: review queue with offerings and the reasons why they need to be checked.">
+              <span class="shot-label">Editorial</span>
+            </a>
+          </div>
+          <figcaption><strong>Website:</strong> everyday-language search with recognised filters. <strong>Editorial:</strong> review queue with reasons. Click to enlarge. The interface is in German.</figcaption>
+        </figure>
+      </div>
+      <p class="notice"><strong>Note:</strong> The website is not yet publicly available. It currently runs locally; operation on a dedicated server will follow. This page and the GitHub repository contain no collected offering data.</p>
+    </section>
+
+    <section id="flow">
+      <h2>The path of an offering: from course programme to search</h2>
+      <p class="section-lead">A course is listed on a provider's website. Step by step it shows where fixed program code decides, where a language model is needed and where a person has the final say. Every fetch is logged with hash, tokens, cost and any limits encountered.</p>
+      <ol class="steps">
+        <li><p><strong>The source is due.</strong> Every source in the register has a collection method and a frequency: large event sources daily, quiet long-running offerings every few weeks. A background worker starts the due fetches once a day.</p></li>
+        <li><p><strong>First, the rules check.</strong> A guard reads the website's robots.txt. If it blocks the request, even if it only names AI crawlers, the run ends here. The source goes on a follow-up list, where the editors decide whether to contact the provider or maintain the offering by hand.</p></li>
+        <li><p><strong>Fetch and hash comparison.</strong> Depending on the page, a simple HTTP request, a browser (Playwright) for JavaScript pages or Apache Tika for PDF programmes fetches the content. The cleaned content is hashed. If it is unchanged, the run is over and has cost no tokens.</p></li>
+        <li><p><strong>Extraction.</strong> For common page templates a fixed adapter reads the details without any language model. For other pages a low-cost language model receives the cleaned text and fills in a fixed form (JSON following a given schema). The program code validates the form (Pydantic) before it goes further.</p>
+          <div class="example"><span class="example-label">Simplified, invented example</span>Page text: "Comic drawing for kids, ages 9–12, Wed 2–4 pm, from 15 January, 6 afternoons, CHF 60, register online"<br>→ Title: Comic drawing · Age: 9–12 · Dates: Wednesday 2–4 pm from 15 Jan · Cost: CHF 60 · Access: registration</div></li>
+        <li><p><strong>Enrichment.</strong> Personal data such as personal email addresses is removed before anything is stored. The address is resolved via Swisstopo and mapped to a district and quarter. The language model assigns the offering to one of the six domains and writes a short description in its own words, marked as AI-generated.</p></li>
+        <li><p><strong>Quality and duplicates.</strong> Fixed rules check required fields and age ranges. If the same offering also appears on another website, it is suggested as a duplicate, and the provider's own page takes precedence. If a source suddenly delivers far fewer offerings than usual, the published ones stay untouched and the source goes to the editors.</p></li>
+        <li><p><strong>Approval.</strong> The editors see the offering with the reason for review, add missing details and approve it. Unclear cases under the inclusion rule are saved with a rationale as borderline cases, as a reference for similar cases.</p></li>
+        <li><p><strong>The search.</strong> On the website a language model translates the query into filters. If the daily budget is used up or the model is unavailable, a rule-based parser takes over.</p>
+          <div class="example"><span class="example-label">Example</span>Query: "gratis Fussball für 10-Jährige in Oerlikon" (free football for 10-year-olds in Oerlikon)<br>→ Domain: movement and sport · Keyword: football · Age: 10 · Cost: free · Quarter: Oerlikon</div></li>
+      </ol>
+    </section>
+
+    <section id="capabilities">
+      <h2>What the system can do today</h2>
+      <p class="section-lead">Built and covered by automated tests. Measurements of extraction quality will follow after the first complete runs with real sources.</p>
+      <div class="table-wrap">
+        <table class="results">
+          <thead><tr><th scope="col">Capability</th><th scope="col">Implementation</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Economical collection</strong><span>Fixed adapters without AI, hash comparison, language model only for changed content</span></td><td data-label="Implementation">Daily budget as a hard limit, cost per fetch logged in Swiss francs</td></tr>
+            <tr><td><strong>Difficult pages</strong><span>Pages built in the browser, and PDF or Word programmes</span></td><td data-label="Implementation">Playwright, Apache Tika, two-stage hash for documents</td></tr>
+            <tr><td><strong>Following the rules</strong><span>robots.txt before every request, including AI-crawler-only blocks</span></td><td data-label="Implementation">Guard before every network request, follow-up list for blocked sources</td></tr>
+            <tr><td><strong>Quality</strong><span>Missing details, ages outside the rule, duplicates from several sources</span></td><td data-label="Implementation">Fixed validation rules, duplicate suggestions with provider precedence, circuit breaker</td></tr>
+            <tr><td><strong>Editorial review</strong><span>Review queue, field locks, merging, borderline cases, feedback</span></td><td data-label="Implementation">Dedicated interface, manual values locked against later runs</td></tr>
+            <tr><td><strong>Search</strong><span>Everyday language, faceted filters, four-question guide, detail pages</span></td><td data-label="Implementation">Language model with rule-based fallback and its own budget</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="principles">
+      <h2>Principles</h2>
+      <p class="section-lead">These principles define how the system handles sources, content and data. They are implemented in the code. A short legal review is planned before the public website goes live.</p>
+      <ol class="principles">
+        <li><div><h3>robots.txt applies</h3><p>A block that only names AI crawlers is respected too. Logins, captchas and bot checks are never bypassed. Cookie banners are accepted only when the public content does not appear otherwise, and this is logged.</p></div></li>
+        <li><div><h3>Take the facts, write the text</h3><p>Title, date, location, price and age are taken over. Descriptions are written in original words and marked as AI-generated. Every offering links to the provider's page.</p></div></li>
+        <li><div><h3>No personal data</h3><p>Personal details are removed before anything is stored. An offering that still contains personal data cannot be approved, not even by force.</p></div></li>
+        <li><div><h3>A person approves</h3><p>The pipeline proposes, the editors decide. No later run overwrites a manual correction.</p></div></li>
+        <li><div><h3>Deterministic before language model</h3><p>Where fixed adapters and rules work reliably, no language model runs. A hash comparison prevents calls for unchanged pages, and a daily budget limits the cost.</p></div></li>
+        <li><div><h3>No silent data loss</h3><p>If a provider redesigns its website and suddenly delivers hardly any offerings, the published ones remain until the editors have decided.</p></div></li>
+        <li><div><h3>No accounts, no tracking</h3><p>The public website requires no sign-in and uses no tracking cookies or analytics. Feedback is anonymous.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="tech">
+      <h2>Architecture and tech stack</h2>
+      <p class="section-lead">An offering passes through seven layers, from the source to the website. Logging and budget, and data protection, run alongside.</p>
+      <div class="arch">
+        <div class="arch-stack">
+          <div class="layer">
+            <div class="layer-name">Sources<small>400+ providers</small></div>
+            <div class="chips"><span class="chip">Websites</span><span class="chip">Course booking systems</span><span class="chip">PDF programmes</span><span class="chip plan">Feeds and calendar files</span><span class="chip plan">Self-entry</span></div>
+          </div>
+          <div class="layer">
+            <div class="layer-name">Rules check<small>before every request</small></div>
+            <div class="chips"><span class="chip gov">robots.txt</span><span class="chip gov">AI crawler blocks</span><span class="chip gov">Follow-up list</span></div>
+          </div>
+          <div class="layer">
+            <div class="layer-name">Fetching<small>method catalogue</small></div>
+            <div class="chips"><span class="chip">Fixed adapters</span><span class="chip">HTTP</span><span class="chip">Browser (Playwright)</span><span class="chip">Documents (Tika)</span><span class="chip">Hash watcher</span></div>
+          </div>
+          <div class="layer">
+            <div class="layer-name">Extraction<small>facts and structure</small></div>
+            <div class="chips"><span class="chip">Language model with schema</span><span class="chip">Short description in own words</span><span class="chip">Addresses (Swisstopo)</span><span class="chip gov">Remove personal data</span></div>
+          </div>
+          <div class="layer">
+            <div class="layer-name">Quality<small>rules and duplicates</small></div>
+            <div class="chips"><span class="chip">Validation rules</span><span class="chip">Duplicate detection</span><span class="chip gov">Circuit breaker</span></div>
+          </div>
+          <div class="layer">
+            <div class="layer-name">Editorial<small>human-in-the-loop</small></div>
+            <div class="chips"><span class="chip gov">Approval</span><span class="chip gov">Field locks</span><span class="chip">Borderline cases</span><span class="chip">Feedback</span></div>
+          </div>
+          <div class="layer">
+            <div class="layer-name">Register and website<small>search</small></div>
+            <div class="chips"><span class="chip">PostgreSQL (HSDS-based)</span><span class="chip">Everyday language</span><span class="chip">Facets</span><span class="chip">Guide</span><span class="chip plan">Semantic search (pgvector)</span></div>
+          </div>
+        </div>
+        <div class="arch-side">
+          <div class="side-box">
+            <h3>Logging and budget</h3>
+            <div class="chips"><span class="chip">Fetch log per run</span><span class="chip">Tokens and cost</span><span class="chip gov">Daily budget</span><span class="chip">Daily background worker</span></div>
+          </div>
+          <div class="side-box">
+            <h3>Data protection</h3>
+            <div class="chips"><span class="chip gov">No accounts</span><span class="chip gov">No tracking</span><span class="chip gov">Anonymous feedback</span><span class="chip gov plan">EU/CH language model without retention</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="legend"><span class="chip">Function</span><span class="chip gov">Governance and protection</span><span class="chip plan">dashed: planned</span></div>
+
+      <h3 class="stack-title">Tech stack</h3>
+      <dl class="stack">
+        <div><dt>Backend</dt><dd>Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2, Alembic</dd></div>
+        <div><dt>Fetching</dt><dd>httpx, Playwright for JavaScript pages, Apache Tika for documents</dd></div>
+        <div><dt>Language models</dt><dd>Low-cost models through an OpenAI-compatible interface, provider interchangeable; structured output validated with a Pydantic schema</dd></div>
+        <div><dt>Database</dt><dd>PostgreSQL, own model based on Open Referral HSDS; pgvector for semantic search planned</dd></div>
+        <div><dt>Frontend</dt><dd>Next.js with App Router, TypeScript, Tailwind CSS, server-side rendered</dd></div>
+        <div><dt>Configuration</dt><dd>Domains, inclusion rule, guide and prompts as files, separate from the core</dd></div>
+        <div><dt>Tests</dt><dd>pytest (220 tests) and Vitest (59 tests), Ruff for the Python code</dd></div>
+        <div><dt>Operations</dt><dd>Planned: Docker Compose behind Traefik on a dedicated server</dd></div>
+        <div><dt>Development</dt><dd>Claude Code with Claude Opus 5.5, Google Antigravity with Gemini, VS Code, Git and GitHub</dd></div>
+      </dl>
+    </section>
+
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about">
+        <div>
+          <p>I am Beat Hutter, based near Zurich, and my focus is automation and AI. For about twenty years I worked at large banks, at Credit Suisse and UBS: first as a financial controller in planning and management reporting at group level, then as a business analyst and product owner for large, business-critical planning and reporting systems of the finance function.</p>
+          <p>Along the way I accompanied the full software lifecycle: from strategy and the selection of use cases through prototype, design, development and testing to rollout and operation, as a business analyst and requirements engineer and as a bridge between the business and development.</p>
+          <p>Since 2024 I have been working intensively with AI and automation, including low-code and no-code tools, with continuing education in AI strategy, building agents and AI governance (AIGP).</p>
+          <h3>How I work</h3>
+          <p>Direction, decisions and tests are mine. Every building block starts with a specification that I approve, followed by a plan and then test-driven implementation. Fundamental questions are recorded as architecture decisions with their reasoning. Code and tests are written alternately with Claude Code and Google Antigravity.</p>
+          <p>The project has grown in building blocks: data model and source register, collection pipeline, quality and editorial review, public website, and most recently documents and the background worker. Before that came a source analysis covering more than 400 providers. Next come operation on the dedicated server and the first wave of real sources.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://www.linkedin.com/in/beat-hutter-2687414b/" target="_blank" rel="noopener"><svg class="in" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>Profile on LinkedIn</a>
+          </div>
+        </div>
+        <div class="about-side">
+          <div class="card facts">
+            <h3>Project cost</h3>
+            <dl>
+              <dt>Model cost</dt><dd>Low-cost language models, billed by usage, with a daily budget of CHF 2</dd>
+              <dt>Licence cost</dt><dd>None (open source: FastAPI, Next.js, PostgreSQL, Playwright, Apache Tika)</dd>
+              <dt>Operations</dt><dd>Planned on a dedicated Linux server</dd>
+            </dl>
+          </div>
+          <a class="card project" href="https://lab.bh-automation.cloud/en/" target="_blank" rel="noopener">
+            <span class="project-kicker">Another project</span>
+            <h3>Enterprise AI Lab</h3>
+            <p>An AI agent works in a fictitious Swiss company: quotes, invoices, monthly report, inbox. With guardrails, human-in-the-loop and measurement against target values.</p>
+            <span class="more">lab.bh-automation.cloud →</span>
+          </a>
+          <a class="card project" href="https://museum-rag.bh-automation.cloud/en/" target="_blank" rel="noopener">
+            <span class="project-kicker">Another project</span>
+            <h3>Museum RAG</h3>
+            <p>A chat assistant answers questions about village history from the publications of a local museum, with source references and matching photos from the archive.</p>
+            <span class="more">museum-rag.bh-automation.cloud →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="bottom">
+  <div class="wrap">
+    <span>© 2026 Beat Hutter</span>
+    <nav aria-label="Footer">
+      <a href="mailto:beat.b.hutter@gmail.com">beat.b.hutter@gmail.com</a>
+      <a href="https://www.linkedin.com/in/beat-hutter-2687414b/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/BeatHutter/bildungsangebote-register" target="_blank" rel="noopener">GitHub</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
