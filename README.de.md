@@ -4,9 +4,17 @@
 
 Ein Register öffentlicher und gemeinnütziger Bildungsangebote für Kinder, Jugendliche und Familien. Eine Pipeline holt die Angebote regelmässig von den Websites der Anbieter ab, ein Sprachmodell bringt sie in eine feste Struktur, und eine Redaktion gibt sie frei. Eltern und Jugendliche finden sie danach über eine Suche in Alltagssprache. Pilotgebiet ist die Stadt Zürich, später der ganze Kanton.
 
-> **Status (08.12.2026): Pilot in Entwicklung.** Pipeline, Redaktion und Website sind gebaut und laufen lokal. Der Betrieb auf einem eigenen Server und die öffentliche Website für Familien folgen. Dieses Repository enthält vorerst die Dokumentation und die Projektseite, der Code folgt später in Auszügen.
+> **Work in Progress (15.12.2026).** Pipeline, Redaktion und Website sind gebaut und laufen lokal, die erste Welle echter Quellen ist abgeholt. Der Betrieb auf einem eigenen Server und die öffentliche Website für Familien folgen. Dieses Repository enthält die Dokumentation, die Projektseite und einen [Code-Auszug](code/README.md#deutsch), der für sich allein läuft.
 
 Projektseite: <https://bildungsangebote.bh-automation.cloud>
+
+## Screenshots
+
+| Website: Suche in Alltagssprache | Redaktion: Prüfliste mit Gründen |
+| --- | --- |
+| [![Website mit erkannten Filtern und passenden Angeboten](docs/assets/website.webp)](docs/assets/website.webp) | [![Redaktion mit Angeboten zur Prüfung](docs/assets/redaktion.webp)](docs/assets/redaktion.webp) |
+
+Die Screenshots zeigen erfundene Beispieldaten.
 
 ## Ausgangslage
 
@@ -53,12 +61,11 @@ Ein Hintergrunddienst führt die Abholläufe, die Ablaufprüfung und die Linkpr�
 | Messgrösse | Wert |
 | --- | ---: |
 | Geprüfte Quellen in der Quellenanalyse | über 400 |
-| Kernquellen der ersten Welle | 54 |
 | Bereiche (z. B. Lernen und Nachhilfe, Bewegung und Sport) | 6 |
-| Automatische Tests Backend | 220 |
-| Automatische Tests Frontend | 59 |
+| Automatische Tests Backend | 491 |
+| Automatische Tests Frontend | 88 |
 
-Messwerte zur Qualität der Extraktion folgen nach den ersten vollständigen Läufen.
+**Erste Welle mit echten Quellen (11.12.2026):** 57 von 58 Quellen wurden abgeholt. Eine wurde ausgelassen, weil ihre robots.txt KI-Crawler sperrt. Der Lauf fand 108 neue Angebote und kostete CHF 1.52 für das Sprachmodell. Von allen bisher abgeholten Angeboten sind 46 von Hand freigegeben. Die Prüfung zeigte auch, wo die Aufnahmeregel noch unklar ist, zum Beispiel bei Infoveranstaltungen. Messwerte zur Qualität der Extraktion folgen.
 
 ## Technik
 
@@ -90,6 +97,7 @@ Die Grundsätze sind auf der [Projektseite](https://bildungsangebote.bh-automati
 | Pfad | Inhalt |
 | --- | --- |
 | `README.md`, `README.de.md` | Diese Übersicht auf Englisch und Deutsch |
+| [`code/`](code/README.md#deutsch) | Auszug aus der Pipeline, mit Tests: robots.txt-Prüfung, Hash-Vergleich, Sprachmodell mit Budget, Personendaten, Prüfregeln, Dubletten |
 | [`documentation/architecture.md`](documentation/architecture.md#deutsche-fassung) | Schichten, Datenfluss, Komponenten |
 | [`documentation/pipeline.md`](documentation/pipeline.md#deutsche-fassung) | Methodenkatalog, Hash-Vergleich, Budget, Abholprotokoll |
 | [`documentation/decisions.md`](documentation/decisions.md#deutsche-fassung) | Die wichtigsten Designentscheide mit Begründung |
@@ -101,7 +109,7 @@ Die Grundsätze sind auf der [Projektseite](https://bildungsangebote.bh-automati
 
 Die Dokumente unter `documentation/` enthalten eine englische und eine deutsche Fassung in derselben Datei.
 
-Nicht veröffentlicht werden die Quellenanalyse, die abgeholten Angebotsdaten und interne Arbeitsunterlagen.
+Nicht veröffentlicht werden die vollständige Anwendung, die Quellenanalyse, die abgeholten Angebotsdaten und interne Arbeitsunterlagen.
 
 ## Lizenz
 

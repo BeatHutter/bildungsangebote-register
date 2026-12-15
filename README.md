@@ -4,9 +4,17 @@
 
 A register of public and non-profit education offerings for children, young people and families. A pipeline collects the offerings from the providers' websites on a regular schedule, a language model puts them into a fixed structure, and an editorial team approves them. Parents and young people then find them through a search in everyday language. The pilot area is the city of Zurich, later the whole canton.
 
-> **Status (8 Dec 2026): pilot in development.** The pipeline, the editorial interface and the website are built and run locally. Operation on a dedicated server and the public website for families come next. For now this repository contains the documentation and the project page; selected parts of the code will follow later.
+> **Work in progress (15 Dec 2026).** The pipeline, the editorial interface and the website are built and run locally; the first wave of real sources has been collected. Operation on a dedicated server and the public website for families come next. This repository contains the documentation, the project page and a [code excerpt](code/) that runs on its own.
 
 Project page: <https://bildungsangebote.bh-automation.cloud/en/>
+
+## Screenshots
+
+| Website: search in everyday language | Editorial interface: review list with reasons |
+| --- | --- |
+| [![Website with recognised filters and matching offerings](docs/assets/website.webp)](docs/assets/website.webp) | [![Editorial interface with offerings to review](docs/assets/redaktion.webp)](docs/assets/redaktion.webp) |
+
+The interface is in German. The screenshots show invented sample data.
 
 ## Background
 
@@ -53,12 +61,11 @@ A background worker runs the collection, the expiry check and the link check eve
 | Metric | Value |
 | --- | ---: |
 | Sources reviewed in the source analysis | more than 400 |
-| Core sources in the first wave | 54 |
 | Domains (e.g. learning and tutoring, movement and sport) | 6 |
-| Automated tests, backend | 220 |
-| Automated tests, frontend | 59 |
+| Automated tests, backend | 491 |
+| Automated tests, frontend | 88 |
 
-Measurements of extraction quality will follow after the first complete runs.
+**First wave with real sources (11 Dec 2026):** 57 of 58 sources were fetched. One was skipped because its robots.txt blocks AI crawlers. The run found 108 new offerings and cost CHF 1.52 in model usage. Of all offerings collected so far, 46 have been approved by hand. The review also showed where the inclusion rule is still unclear, for example for information events. Measurements of extraction quality will follow.
 
 ## Technology
 
@@ -90,6 +97,7 @@ The principles are described in more detail on the [project page](https://bildun
 | Path | Content |
 | --- | --- |
 | `README.md`, `README.de.md` | This overview in English and German |
+| [`code/`](code/) | Excerpt from the pipeline, with tests: robots.txt check, hashing, language model with budget, personal data, quality rules, duplicates |
 | [`documentation/architecture.md`](documentation/architecture.md) | Layers, data flow, components |
 | [`documentation/pipeline.md`](documentation/pipeline.md) | Method catalogue, hash comparison, budget, fetch log |
 | [`documentation/decisions.md`](documentation/decisions.md) | The key design decisions and their rationale |
@@ -101,7 +109,7 @@ The principles are described in more detail on the [project page](https://bildun
 
 The documents in `documentation/` contain an English and a German version in the same file.
 
-The source analysis, the collected offering data and internal working documents are not published.
+The complete application, the source analysis, the collected offering data and internal working documents are not published.
 
 ## Licence
 

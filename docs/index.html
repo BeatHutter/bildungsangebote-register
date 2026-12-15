@@ -31,7 +31,7 @@
     <section class="hero" id="projekt">
       <div class="hero-grid">
       <div class="hero-text">
-      <p class="eyebrow">Projektpräsentation · Pilot in Entwicklung · Stand 08.12.2026</p>
+      <p class="eyebrow">Projektpräsentation · Work in Progress · Stand 15.12.2026</p>
       <h1>Zentrales Register für Bildungsangebote</h1>
       <p class="subline">Alle Angebote für Kinder und Jugendliche an einem Ort. Eine Pipeline holt sie ab, KI bringt sie in Form, eine Redaktion gibt frei.</p>
       <p class="lead">In Zürich gibt es Hunderte Angebote für Kinder und Jugendliche: <strong>Nachhilfe, Berufswahl, Musik, Sport, Beratung, Kurse für Eltern</strong>. Sie stammen von Stadt und Kanton, Gemeinschaftszentren, Bibliotheken, Vereinen und Stiftungen. Jeder Anbieter veröffentlicht auf seiner eigenen Website, oft als PDF oder in einer Kurssoftware. <strong>Eine Übersicht über alle gibt es nicht.</strong></p>
@@ -49,7 +49,7 @@
         <div class="kpi"><strong>über 400 Quellen</strong><span>geprüft und je einer Abholmethode zugeordnet</span></div>
         <div class="kpi"><strong>6 Bereiche</strong><span>von Lernen und Nachhilfe bis Bewegung und Sport, für 0 bis 20 Jahre</span></div>
         <div class="kpi"><strong>8 Abholmethoden</strong><span>vom festen Adapter ohne KI bis zum Lesen von PDF-Programmen, 5 davon in Betrieb</span></div>
-        <div class="kpi"><strong>279 Tests</strong><span>automatisch, für Pipeline, Redaktion und Website</span></div>
+        <div class="kpi"><strong>579 Tests</strong><span>automatisch, für Pipeline, Redaktion und Website</span></div>
       </div>
     </section>
 
@@ -97,7 +97,8 @@
 
     <section id="funktionen">
       <h2>Was das System heute kann</h2>
-      <p class="section-lead">Gebaut und mit automatischen Tests abgesichert. Messwerte zur Qualität der Extraktion folgen nach den ersten vollständigen Läufen mit echten Quellen.</p>
+      <p class="section-lead">Gebaut und mit automatischen Tests abgesichert. Ein <a href="https://github.com/BeatHutter/bildungsangebote-register/tree/main/code" target="_blank" rel="noopener">Auszug aus dem Code</a> liegt auf GitHub.</p>
+      <p class="section-lead"><strong>Erste Welle mit echten Quellen (11.12.2026):</strong> 57 von 58 Quellen abgeholt, eine ausgelassen, weil ihre robots.txt KI-Crawler sperrt. Der Lauf fand 108 neue Angebote und kostete CHF 1.52 für das Sprachmodell. Bisher sind 46 Angebote von Hand freigegeben. Messwerte zur Qualität der Extraktion folgen.</p>
       <div class="table-wrap">
         <table class="results">
           <thead><tr><th scope="col">Fähigkeit</th><th scope="col">Umsetzung</th></tr></thead>
@@ -182,7 +183,7 @@
         <div><dt>Datenbank</dt><dd>PostgreSQL, eigenes Modell angelehnt an Open Referral HSDS; pgvector für semantische Suche geplant</dd></div>
         <div><dt>Frontend</dt><dd>Next.js mit App Router, TypeScript, Tailwind CSS, server-seitig gerendert</dd></div>
         <div><dt>Konfiguration</dt><dd>Bereiche, Aufnahmeregel, Wegweiser und Prompts als Dateien, getrennt vom Kern</dd></div>
-        <div><dt>Tests</dt><dd>pytest (220 Tests) und Vitest (59 Tests), Ruff für den Python-Code</dd></div>
+        <div><dt>Tests</dt><dd>pytest (491 Tests) und Vitest (88 Tests), Ruff für den Python-Code</dd></div>
         <div><dt>Betrieb</dt><dd>Geplant: Docker Compose hinter Traefik auf eigenem Server</dd></div>
         <div><dt>Entwicklung</dt><dd>Claude Code mit Claude Opus 5.5, Google Antigravity mit Gemini, VS Code, Git und GitHub</dd></div>
       </dl>
@@ -198,7 +199,7 @@
           <p>Seit 2024 beschäftige ich mich intensiv mit KI und Automation, auch mit Low- und No-Code-Werkzeugen, und habe mich in KI-Strategie, im Bau von Agenten und in AI Governance (AIGP) weitergebildet.</p>
           <h3>Meine Arbeitsweise</h3>
           <p>Richtung, Entscheide und Tests liegen bei mir. Vor jedem Baustein steht eine Spezifikation, die ich freigebe, danach ein Plan, dann die testgetriebene Umsetzung. Grundsatzfragen halte ich als Architekturentscheide mit Begründung fest. Code und Tests entstehen abwechselnd mit Claude Code und Google Antigravity.</p>
-          <p>Das Projekt ist in Bausteinen gewachsen: Datenmodell und Quellenregister, Abhol-Pipeline, Qualität und Redaktion, öffentliche Website, zuletzt Dokumente und Hintergrunddienst. Vorher stand eine Quellenanalyse mit über 400 Anbietern. Als Nächstes folgen der Betrieb auf dem eigenen Server und die erste Welle echter Quellen.</p>
+          <p>Das Projekt ist in Bausteinen gewachsen: Datenmodell und Quellenregister, Abhol-Pipeline, Qualität und Redaktion, öffentliche Website, Dokumente und Hintergrunddienst, zuletzt die erste Welle echter Quellen. Vorher stand eine Quellenanalyse mit über 400 Anbietern. Als Nächstes folgen die zweite Welle und der Betrieb auf dem eigenen Server.</p>
           <div class="actions">
             <a class="btn primary" href="https://www.linkedin.com/in/beat-hutter-2687414b/" target="_blank" rel="noopener"><svg class="in" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>Profil auf LinkedIn</a>
           </div>

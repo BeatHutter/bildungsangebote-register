@@ -1,0 +1,14 @@
+# Thema «Bildung» (Auszug). Derselbe Kern kann mit einer anderen Datei ein anderes Thema bedienen.
+domains:
+  - learning_tutoring     # Lernen und Nachhilfe
+  - career_vocational     # Berufswahl und Ausbildung
+  - creativity_crafts     # Kreativität und Handwerk
+  - movement_sport        # Bewegung und Sport
+  - counseling            # Beratung
+  - shared_experiences    # Gemeinsam lernen und erleben
+age_max: 20
+valid_municipalities:
+  - Stadt Zürich
+  - Zürich
+  - Kanton Zürich
+duplicate_title_similarity_threshold: 0.78

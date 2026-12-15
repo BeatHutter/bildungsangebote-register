@@ -4,6 +4,17 @@ Alle wesentlichen Änderungen an diesem Repository. Das Format folgt [Keep a Cha
 
 ## [Unreleased]
 
+## [0.2.0] – 2026-12-15
+
+### Hinzugefügt
+
+- Code-Auszug unter `code/`, für sich lauffähig und mit Tests: robots.txt-Prüfung, Hash-Vergleich, Sprachmodell-Anbindung mit Tagesbudget, Entfernen von Personendaten, Prüfregeln und Dublettenerkennung.
+- Screenshots im README.
+
+### Geändert
+
+- README und Projektseite: Stand nach der ersten Welle mit echten Quellen, aktuelle Testzahlen.
+
 ## [0.1.0] – 2026-12-09
 
 ### Hinzugefügt

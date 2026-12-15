@@ -31,7 +31,7 @@
     <section class="hero" id="project">
       <div class="hero-grid">
       <div class="hero-text">
-      <p class="eyebrow">Project presentation · pilot in development · as of 8 Dec 2026</p>
+      <p class="eyebrow">Project presentation · work in progress · as of 15 Dec 2026</p>
       <h1>A central register for education offerings</h1>
       <p class="subline">All offerings for children and young people in one place. A pipeline collects them, AI puts them into shape, editors approve them.</p>
       <p class="lead">Zurich has hundreds of offerings for children and young people: <strong>tutoring, career choice, music, sport, counselling, courses for parents</strong>. They come from the city and the canton, community centres, libraries, clubs and foundations. Each provider publishes on its own website, often as a PDF or inside a course booking system. <strong>There is no overview of all of them.</strong></p>
@@ -49,7 +49,7 @@
         <div class="kpi"><strong>400+ sources</strong><span>reviewed and each assigned a collection method</span></div>
         <div class="kpi"><strong>6 domains</strong><span>from learning and tutoring to movement and sport, for ages 0 to 20</span></div>
         <div class="kpi"><strong>8 collection methods</strong><span>from fixed adapters without AI to reading PDF programmes, 5 of them in use</span></div>
-        <div class="kpi"><strong>279 tests</strong><span>automated, for pipeline, editorial interface and website</span></div>
+        <div class="kpi"><strong>579 tests</strong><span>automated, for pipeline, editorial interface and website</span></div>
       </div>
     </section>
 
@@ -97,7 +97,8 @@
 
     <section id="capabilities">
       <h2>What the system can do today</h2>
-      <p class="section-lead">Built and covered by automated tests. Measurements of extraction quality will follow after the first complete runs with real sources.</p>
+      <p class="section-lead">Built and covered by automated tests. An <a href="https://github.com/BeatHutter/bildungsangebote-register/tree/main/code" target="_blank" rel="noopener">excerpt of the code</a> is on GitHub.</p>
+      <p class="section-lead"><strong>First wave with real sources (11 Dec 2026):</strong> 57 of 58 sources were fetched; one was skipped because its robots.txt blocks AI crawlers. The run found 108 new offerings and cost CHF 1.52 in model usage. So far, 46 offerings have been approved by hand. Measurements of extraction quality will follow.</p>
       <div class="table-wrap">
         <table class="results">
           <thead><tr><th scope="col">Capability</th><th scope="col">Implementation</th></tr></thead>
@@ -182,7 +183,7 @@
         <div><dt>Database</dt><dd>PostgreSQL, own model based on Open Referral HSDS; pgvector for semantic search planned</dd></div>
         <div><dt>Frontend</dt><dd>Next.js with App Router, TypeScript, Tailwind CSS, server-side rendered</dd></div>
         <div><dt>Configuration</dt><dd>Domains, inclusion rule, guide and prompts as files, separate from the core</dd></div>
-        <div><dt>Tests</dt><dd>pytest (220 tests) and Vitest (59 tests), Ruff for the Python code</dd></div>
+        <div><dt>Tests</dt><dd>pytest (491 tests) and Vitest (88 tests), Ruff for the Python code</dd></div>
         <div><dt>Operations</dt><dd>Planned: Docker Compose behind Traefik on a dedicated server</dd></div>
         <div><dt>Development</dt><dd>Claude Code with Claude Opus 5.5, Google Antigravity with Gemini, VS Code, Git and GitHub</dd></div>
       </dl>
@@ -198,7 +199,7 @@
           <p>Since 2024 I have been working intensively with AI and automation, including low-code and no-code tools, with continuing education in AI strategy, building agents and AI governance (AIGP).</p>
           <h3>How I work</h3>
           <p>Direction, decisions and tests are mine. Every building block starts with a specification that I approve, followed by a plan and then test-driven implementation. Fundamental questions are recorded as architecture decisions with their reasoning. Code and tests are written alternately with Claude Code and Google Antigravity.</p>
-          <p>The project has grown in building blocks: data model and source register, collection pipeline, quality and editorial review, public website, and most recently documents and the background worker. Before that came a source analysis covering more than 400 providers. Next come operation on the dedicated server and the first wave of real sources.</p>
+          <p>The project has grown in building blocks: data model and source register, collection pipeline, quality and editorial review, public website, documents and the background worker, and most recently the first wave of real sources. Before that came a source analysis covering more than 400 providers. Next come the second wave and operation on the dedicated server.</p>
           <div class="actions">
             <a class="btn primary" href="https://www.linkedin.com/in/beat-hutter-2687414b/" target="_blank" rel="noopener"><svg class="in" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>Profile on LinkedIn</a>
           </div>

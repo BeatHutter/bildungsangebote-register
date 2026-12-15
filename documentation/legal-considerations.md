@@ -13,7 +13,7 @@ This page describes how the project handles the legal questions of collecting pu
 - Logins, captchas and bot checks are never bypassed.
 - Cookie banners are accepted only when the public content does not appear otherwise; this is logged.
 
-A recheck in December 2026 found three sources with AI crawler blocks among more than 400; none of them is in the first wave. They are contacted or maintained by hand.
+A recheck in December 2026 found three sources with AI crawler blocks among more than 400; none of them is in the first wave. The first full run then came across a block at one first-wave source and skipped it. Blocked sources are contacted or maintained by hand.
 
 ## Copyright
 
@@ -42,7 +42,7 @@ Diese Seite beschreibt, wie das Projekt mit den rechtlichen Fragen beim Abholen 
 - Logins, Captchas und Bot-Prüfungen werden nie umgangen.
 - Cookie-Banner werden nur akzeptiert, wenn der öffentliche Inhalt sonst nicht erscheint; das wird protokolliert.
 
-Eine Nachprüfung im Dezember 2026 fand unter über 400 Quellen drei mit KI-Crawler-Sperre; keine davon gehört zur ersten Welle. Sie werden angefragt oder von Hand gepflegt.
+Eine Nachprüfung im Dezember 2026 fand unter über 400 Quellen drei mit KI-Crawler-Sperre; keine davon gehört zur ersten Welle. Beim ersten vollständigen Lauf stiess die Pipeline bei einer Quelle der ersten Welle auf eine Sperre und liess sie aus. Gesperrte Quellen werden angefragt oder von Hand gepflegt.
 
 ### Urheberrecht
 

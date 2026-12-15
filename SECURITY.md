@@ -8,4 +8,4 @@ Please report security issues confidentially. Use "Report a vulnerability" in th
 
 ## Geltungsbereich
 
-Dieses Repository enthält Dokumentation und die Projektseite, aber keine Zugangsdaten und keine abgeholten Angebotsdaten. Hinweise auf versehentlich veröffentlichte Schlüssel, Passwörter oder Personendaten sind trotzdem willkommen und werden vorrangig behandelt.
+Dieses Repository enthält Dokumentation, die Projektseite und einen Code-Auszug, aber keine Zugangsdaten und keine abgeholten Angebotsdaten. Hinweise auf versehentlich veröffentlichte Schlüssel, Passwörter oder Personendaten sind trotzdem willkommen und werden vorrangig behandelt.
