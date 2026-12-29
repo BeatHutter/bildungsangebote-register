@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](README.de.md)
 
-A register of public and non-profit education offerings for children, young people and families. A pipeline collects the offerings from the providers' websites on a regular schedule, a language model reads and assesses them within firm guardrails, and an editorial team approves them. Parents and young people then find them through a search in everyday language. The pilot area is the city of Zurich, later the whole canton.
+A central register and website for education offerings for children, young people and their parents. An AI reads the providers' websites and, combined with deterministic rules, fills a structured database. It can be searched with filters, through a guided search or in natural language. The pilot area is the city of Zurich, later the whole canton.
 
 > **Work in progress (29 Dec 2026).** The pipeline, editorial interface and website run password-protected with PostgreSQL on a dedicated Linux server, with automated deployment and nightly encrypted backup. The public website for families follows next. This repository contains the documentation, the project page and a [code excerpt](code/) that runs on its own.
 
@@ -10,28 +10,30 @@ Project page: <https://bildungsangebote.bh-automation.cloud/en/>
 
 ## Screenshots
 
-| Website: search in the new brand package | Editorial interface: review queue with traffic lights |
-| --- | --- |
-| [![Website in the new brand package with recognised filters and matching offering card](docs/assets/website.webp)](docs/assets/website.webp) | [![Editorial interface with traffic lights, AI inclusion recommendation and rationale](docs/assets/redaktion.webp)](docs/assets/redaktion.webp) |
+| Search and filters | Guided search | Editorial review page |
+| --- | --- | --- |
+| [![Search page with recognised filters and a matching offering](docs/assets/website.webp)](docs/assets/website.webp) | [![Guided search, first of four steps](docs/assets/wegweiser.webp)](docs/assets/wegweiser.webp) | [![Review page with traffic light, recommendation and reasons](docs/assets/redaktion.webp)](docs/assets/redaktion.webp) |
 
-The interface is in German. The screenshots show invented sample data.
+The interface is in German. The screenshots show sample data.
 
 ## Background
 
-Zurich has hundreds of offerings for children and young people: tutoring and homework help, career choice, music and crafts, sport, counselling, courses for parents. They come from the city and the canton, community centres, libraries, clubs and foundations. Each provider publishes on its own website in its own format, often as a PDF or inside a course booking system. There is no overview of all of them. Anyone looking for something for their child has to know where to look.
+The city of Zurich has hundreds of education offerings: tutoring and homework help, career choice, music and crafts, sport, counselling, courses for parents. They come from the city and the canton, community centres, libraries, clubs and foundations. Each provider publishes on its own website, with its own structure and its own way of maintaining content. There is no overview of all of them. Parents looking for an offering for their child spend a lot of time searching.
 
-For the pilot, more than 400 sources were reviewed and each was assigned a collection method. Many sites share the same templates, others need a browser, and some only publish documents. Some change rarely and are easier to maintain by hand.
+For the pilot, more than 400 sources were analysed and each was assigned a retrieval method.
 
 ## AI capabilities and guardrails
 
-The project page explains this with an [example, step by step](https://bildungsangebote.bh-automation.cloud/en/#flow); the measurements so far are under [What the system can do today](https://bildungsangebote.bh-automation.cloud/en/#results).
+The project page shows the [path of an offering step by step](https://bildungsangebote.bh-automation.cloud/en/#flow) and the [main functions with challenge and approach](https://bildungsangebote.bh-automation.cloud/en/#functions).
 
 - **Two-stage extraction.** Beyond the overview page, the pipeline fetches linked detail pages, keeps the article header and reads collapsible date popovers (`data-content`). Separate run-period fields (`from`/`to`) and a strict Pydantic schema keep dates clean. Dates are only taken over when they appear on the page, and never calculated from rules.
 - **AI inclusion check with reference cases.** The model checks each offering against five inclusion questions and incorporates decided borderline cases as references. The result is a recommendation (include, unclear or exclude) with reasoning per criterion.
 - **Isolated second prompt (now replaced by traffic light).** An extra check for "clear cases" ran in a deliberately separate call on plain offering facts after measurements showed prompt bleed in a combined call. In operation it is now switched off in favour of the deterministic traffic light (green, yellow, red).
 - **Evidence check against hallucinations.** Fixed program code checks age figures against the cleaned page text and discards unsupported values. School levels are translated by deterministic logic; plain headings like "Cost and registration" are discarded.
 - **Page search, sitemap prefilter and memory.** AI scans sitemaps and menus for entry pages and reports linked third-party providers (verified against real links). For large multi-page sources, code prefilters the sitemap upfront without AI. Per-provider scope and exclusions go to the model scrubbed of personal data; previously rejected offerings are remembered.
-- **Search in everyday language.** Translates free-text queries into visible, individually removable filters, including age groups and school levels without an exact number. Separate daily budget and a rule-based fallback when unavailable or exhausted.
+- **Learning from decisions.** Rejections with their rule number, decided borderline cases and provider profiles serve as context for the next assessment (in-context learning). When a criterion changes, rejections based on it lose their effect.
+- **Evaluations.** After changes to the criteria, the model reassesses offerings that have already been decided. The human decisions are the reference; deviations are reported with their rule number.
+- **Natural-language search.** Translates free-text queries into visible, individually removable filters, including age groups and school levels without an exact number. Separate daily budget and a rule-based fallback when unavailable or exhausted.
 
 ## Further capabilities
 
@@ -43,7 +45,7 @@ The project page explains this with an [example, step by step](https://bildungsa
 
 ```mermaid
 flowchart LR
-    Q[Sources<br/>websites, PDFs, sitemaps] --> G[Rules check<br/>robots.txt]
+    Q[Sources<br/>websites, sitemaps] --> G[Rules check<br/>robots.txt]
     G -->|blocked| N[Follow-up list]
     G -->|allowed| P[Sitemap prefilter<br/>no AI]
     P --> M[Method catalogue<br/>M3–M6, M8]
@@ -60,11 +62,11 @@ flowchart LR
 1. **Source register and entry-page search:** Each source has a collection method, a wave and a frequency. An AI-assisted page search helps find new entry pages and linked third-party providers.
 2. **Rules check and prefilter:** Before every request a guard checks robots.txt. For large multi-page sources, a sitemap prefilter sorts pages upfront without AI.
 3. **Fetch and hash comparison:** HTTP, Playwright or Apache Tika fetch the content including article headers and date popovers. Only changed content moves on.
-4. **Extraction and evidence check:** Fixed adapters or a low-cost language model with a strict Pydantic schema read overview and detail pages. Code verifies age figures against the page text, drops plain headings and removes personal details before storage.
+4. **Extraction and evidence check:** Fixed adapters or a language model with a strict Pydantic schema read overview and detail pages. Code verifies age figures against the page text, drops plain headings and removes personal details before storage.
 5. **Context, inclusion check and memory:** The model uses scrubbed provider context, decided borderline cases and rejection memory, assesses the five inclusion questions and writes a short description in its own words.
 6. **Editorial review and website:** Editors see traffic light, recommendation and reason, lock manual edits and approve. The website is server-side rendered with a replaceable brand package, without accounts and without tracking.
 
-A background worker for daily collection, expiry checks and link checks is built. While the register is being built up, runs are still started by hand.
+A background worker for daily collection, expiry checks and link checks is built. It will be activated with regular operation.
 
 ## Status
 
@@ -72,7 +74,7 @@ A background worker for daily collection, expiry checks and link checks is built
 | --- | ---: |
 | Sources reviewed in the source analysis | more than 400 |
 | Domains (e.g. learning and tutoring, movement and sport) | 6 |
-| Automated tests, backend (`pytest`) | 841 |
+| Automated tests, backend (`pytest`) | more than 1,000 |
 | Automated tests, frontend (`vitest`) | 165 |
 | Automated script tests, infrastructure (Bats) | 37 |
 
@@ -84,7 +86,7 @@ A background worker for daily collection, expiry checks and link checks is built
 | --- | --- |
 | Backend and pipeline | Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2, Alembic, httpx |
 | Fetching | sitemap prefilter, Playwright for JavaScript pages, Apache Tika for documents |
-| Language models | low-cost models through an OpenAI-compatible interface, provider interchangeable; strict schema and evidence checks |
+| Language models | Kimi K2.6 (Moonshot AI) through an OpenAI-compatible interface, provider interchangeable; strict schema and evidence check |
 | Addresses | Swisstopo GeoAdmin, mapped to district and quarter |
 | Frontend | Next.js (App Router), TypeScript, Tailwind CSS, replaceable brand package |
 | Database | PostgreSQL, four-level model (legal entities → providers → sources → offerings and dates), based on Open Referral HSDS; pgvector planned |
@@ -97,12 +99,11 @@ The core is separate from the topic configuration. Domains, inclusion rule, scho
 
 The principles are described in more detail on the [project page](https://bildungsangebote.bh-automation.cloud/en/#principles):
 
-- **robots.txt applies.** Bot blocks set out in robots.txt are respected, even if they only name AI crawlers.
-- **Take the facts, write the text.** Dates are only taken over when they appear on the page, and not calculated from rules. This is the instruction to the language model; there is no check in code for it yet, so the editors verify it. Descriptions are written in original words and marked as AI-generated.
-- **No personal data.** It is removed before anything is stored, and approval of an offering containing personal data is blocked.
-- **A person approves.** The pipeline proposes, the editors decide.
-- **AI only where needed.** Fixed adapters, sitemap prefilters and hash comparison first, a daily budget as a hard limit.
-- **No accounts, no tracking** on the public website.
+- **Access only where permitted.** robots.txt is followed before every request, even if it only excludes AI crawlers.
+- **Traceable origin.** Every offering is tied to its source. Retrievals and decisions are logged.
+- **Factual accuracy and labelling.** Facts come from the provider's website, and missing details stay empty. Code checks ages against the page text; dates are currently checked by a person. The short description is written by the AI and labelled accordingly.
+- **Data protection.** Personal data is removed before storage; otherwise a second check blocks approval. The website works without accounts or tracking.
+- **Protection of system and data.** Personal logins, encrypted nightly backup, automatic rollback of failed deployments.
 
 ## What is in this repository
 

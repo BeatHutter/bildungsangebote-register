@@ -93,7 +93,7 @@ header.top .wrap { display: flex; align-items: center; justify-content: space-be
   background: var(--petrol-800);
 }
 nav.top-nav { display: flex; gap: 26px; align-items: center; font-size: 15.5px; }
-nav.top-nav a { color: var(--fg); text-decoration: none; transition: color .2s ease; }
+nav.top-nav a { color: var(--fg); text-decoration: none; white-space: nowrap; transition: color .2s ease; }
 nav.top-nav a:hover, nav.top-nav a[aria-current="page"] { color: var(--petrol-800); }
 .lang {
   border: 1px solid var(--border); border-radius: 999px; padding: 4px 14px; background: var(--surface);
@@ -380,3 +380,48 @@ footer.bottom a:hover { color: var(--petrol-800); }
 /* Langer Name: Sprunglinks schon unter 1000 px ausblenden, damit die Kopfzeile nicht übersteht */
 @media (max-width: 1000px) { nav.top-nav .hide-sm { display: none; } }
 @media (max-width: 400px) { .brand { font-size: 14px; } nav.top-nav { gap: 10px; } }
+
+/* ---------- Überarbeitung 29.12.2026 ---------- */
+/* Website: drei Wege als nummerierte Spalten, darunter zwei Bildschirmfotos nebeneinander */
+.ways { list-style: none; counter-reset: w; padding: 0; margin: 0 0 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.ways > li { counter-increment: w; border-top: 2px solid var(--petrol-400); padding-top: 14px; }
+.ways h3::before { content: counter(w) ". "; color: var(--petrol-800); }
+.ways p { margin: 0; color: var(--muted); font-size: 16px; }
+.shots-row.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.plain { margin: 0 0 18px; padding-left: 22px; }
+.plain li { margin: 0 0 10px; }
+.plain li::marker { color: var(--petrol-800); font-weight: 700; }
+.sub { margin: 40px 0 10px; font-size: 20px; }
+
+/* Ablauf: Kennzeichnung, wer den Schritt ausführt */
+.who { display: inline-block; font-size: 12.5px; font-weight: 600; line-height: 1.4; padding: 2px 9px; border-radius: 999px; margin-left: 4px; white-space: nowrap; border: 1px solid; }
+.who.code { background: var(--petrol-100); border-color: var(--petrol-200); color: var(--petrol-900); }
+.who.llm { background: var(--sun-100); border-color: var(--sun-200); color: var(--sun-700); }
+.who.human { background: var(--green-100); border-color: var(--green-200); color: var(--green-900); }
+
+/* Beispiel mit Eingabe links und Ausgabe rechts */
+.io { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); margin: 14px 0 4px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); overflow: hidden; }
+.io > div { padding: 14px 18px; }
+.io > div + div { border-left: 1px solid var(--border); background: var(--petrol-50); }
+.io-label { display: block; font-size: 13px; font-weight: 600; color: var(--petrol-800); margin-bottom: 6px; }
+.io p { margin: 0; font-size: 15px; color: var(--fg); }
+.io dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 2px 16px; font-size: 15px; }
+.io dt { color: var(--muted); }
+.io dd { margin: 0; }
+.steps .io-note { font-size: 15px; margin-top: 8px; }
+
+/* Lernkreislauf und Erkenntnisse */
+.loop { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.insights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 36px; }
+.insights h3 { text-wrap: balance; }
+.insights p { margin: 0; color: var(--muted); }
+
+/* Dreispaltige Tabelle: Funktion, Herausforderung, Lösung */
+.results.three td:first-child { width: 24%; }
+.results.three td:nth-child(2), .results.three td:nth-child(3) { width: 38%; }
+
+@media (max-width: 760px) {
+  .ways, .loop, .insights, .shots-row.pair, .io { grid-template-columns: 1fr; }
+  .io > div + div { border-left: 0; border-top: 1px solid var(--border); }
+  .results.three td:first-child, .results.three td:nth-child(2), .results.three td:nth-child(3) { width: 100%; }
+}

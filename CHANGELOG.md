@@ -6,6 +6,8 @@ Alle wesentlichen Änderungen an diesem Repository. Das Format folgt [Keep a Cha
 
 ### Geändert
 
+- Projektseite (DE und EN) nach einem Detail-Review inhaltlich und sprachlich neu aufgebaut: Website und Redaktion als getrennte Abschnitte, Ablauf mit Kennzeichnung von Programmcode, Sprachmodell und Mensch, neuer Abschnitt zum Lernen aus Entscheiden, Hauptfunktionen mit Herausforderung und Lösungsansatz, Tests und Evaluationen, Governance auf fünf Grundsätze gestrafft.
+- Eingesetztes Sprachmodell genannt (Kimi K2.6), neue Screenshots inklusive Wegweiser. READMEs angeglichen.
 - Projektseite (DE und EN) sprachlich und im Aufbau an die Seiten Enterprise AI Lab und Museum-RAG angeglichen: ein durchgehendes Beispiel, Fachbegriffe erklärt, Tabelle mit Messwerten statt der KI-Karten.
 - Projektseite: Anstoss zum Projekt und Aufwand (rund 60 Stunden) ergänzt.
 - Umgang mit robots.txt einheitlich formuliert: Botsperren gemäss robots.txt werden respektiert.

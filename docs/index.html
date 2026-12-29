@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bildungsangebote-Register – Beat Hutter</title>
-  <meta name="description" content="Projektpräsentation: ein Register öffentlicher und gemeinnütziger Bildungsangebote für Kinder, Jugendliche und Familien in Zürich. Eine KI liest die Websites der Anbieter, feste Regeln prüfen mit, ein Mensch gibt frei. Ein KI-Projekt von Beat Hutter.">
+  <meta name="description" content="Zentrales Register und Website für Bildungsangebote für Kinder, Jugendliche und Eltern in der Stadt Zürich. Eine KI liest die Websites der Anbieter und füllt, kombiniert mit deterministischen Regeln, eine strukturierte Datenbank. Ein KI-Projekt von Beat Hutter.">
   <link rel="alternate" hreflang="de" href="./">
   <link rel="alternate" hreflang="en" href="en/">
-  <link rel="stylesheet" href="style.css?v=20261229b">
+  <link rel="stylesheet" href="style.css?v=20261229c">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -15,10 +15,10 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Bildungsangebote-<span class="wm-ai">Register</span></span></a>
     <nav class="top-nav" aria-label="Hauptnavigation">
-      <a class="hide-sm" href="#anwendung">Anwendung</a>
+      <a class="hide-sm" href="#website">Website</a>
       <a class="hide-sm" href="#ablauf">Ablauf</a>
-      <a class="hide-sm" href="#ergebnisse">Ergebnisse</a>
-      <a class="hide-sm" href="#grundsaetze">Grundsätze</a>
+      <a class="hide-sm" href="#funktionen">Funktionen</a>
+      <a class="hide-sm" href="#grundsaetze">Governance</a>
       <a class="hide-sm" href="#technik">Technik</a>
       <a class="hide-sm" href="#ueber-mich">Über mich</a>
       <a href="datenschutz.html">Datenschutz</a>
@@ -33,10 +33,11 @@
       <div class="hero-grid">
       <div class="hero-text">
       <p class="eyebrow">Projektpräsentation · Work in Progress · Stand 29.12.2026</p>
-      <h1>Zentrales Register für Bildungsangebote</h1>
-      <p class="subline">Angebote für Kinder und Jugendliche in Zürich an einem Ort. Eine KI liest die Websites der Anbieter, feste Regeln prüfen mit, und ein Mensch gibt jedes neue Angebot frei.</p>
-      <p class="lead">In Zürich gibt es <strong>Hunderte Angebote für Kinder und Jugendliche</strong>: Nachhilfe, Berufswahl, Musik, Sport, Beratung, Kurse für Eltern. Viele sind gratis oder günstig, aber oft <strong>wenig bekannt</strong>. Jeder Anbieter veröffentlicht auf seiner eigenen Website, manchmal als PDF oder in einer Kurssoftware. Wer für sein Kind etwas sucht, muss zuerst wissen, wo suchen.</p>
-      <p class="lead">Ich baue dafür ein <strong>Register der öffentlichen und gemeinnützigen Angebote</strong>, zuerst für die Stadt Zürich, später für den ganzen Kanton. Ein Programm holt die Angebote bei den Anbietern ab, ein <strong>Sprachmodell liest sie aus</strong>, und veröffentlicht wird erst nach der <strong>Freigabe durch einen Menschen</strong> (Human-in-the-Loop). Eltern und Jugendliche suchen danach <strong>in normaler Sprache</strong>.</p>
+      <h1>Zentrales Register und Website für Bildungsangebote</h1>
+      <p class="subline">Bildungsangebote für Kinder, Jugendliche und deren Eltern in der Stadt Zürich an einem zentralen Ort. Eine KI liest die Websites der Anbieter und füllt, kombiniert mit deterministischen Regeln, eine strukturierte Datenbank.</p>
+      <p class="lead">In der Stadt Zürich gibt es <strong>Hunderte Bildungsangebote</strong>: Nachhilfe, Berufswahl, Musik, Sport, Beratung, Kurse für Eltern. Viele sind gratis oder günstig, aber <strong>wenig bekannt</strong>. Jeder Anbieter veröffentlicht auf seiner eigenen Website. Wer für sein Kind ein Angebot sucht, investiert heute viel Zeit in die Suche.</p>
+      <p class="lead">Das Register führt die öffentlichen und gemeinnützigen Angebote zusammen, zuerst für die Stadt, später für den ganzen Kanton Zürich. Die Website dazu lässt sich <strong>mit Filtern durchsuchen</strong>, und eine <strong>KI-gestützte Suche</strong> versteht Anfragen in natürlicher Sprache.</p>
+      <p class="lead">In der Anfangsphase überprüft noch ein Mensch die einzelnen Angebote. Ziel ist, dass <strong>KI und deterministische Regeln</strong> den Grossteil dieser Prüfungen übernehmen.</p>
       <div class="actions">
         <a class="btn primary" href="https://github.com/BeatHutter/bildungsangebote-register" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Projekt auf GitHub</a>
         <a class="btn soft" href="https://www.linkedin.com/in/beat-hutter-2687414b/" target="_blank" rel="noopener"><svg class="in" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a>
@@ -47,100 +48,161 @@
       </figure>
       </div>
       <div class="kpis">
-        <div class="kpi"><strong>über 400 Quellen</strong><span>in der Stadt Zürich geprüft: Websites, Kurssoftware und PDF-Programme</span></div>
-        <div class="kpi"><strong>439 Angebote</strong><span>geprüft und freigegeben, der grösste Teil aus den Gemeinschaftszentren</span></div>
-        <div class="kpi"><strong>6 Bereiche</strong><span>von Lernen und Nachhilfe bis Bewegung und Sport, für 0 bis 20 Jahre</span></div>
-        <div class="kpi"><strong>über 1'000 Tests</strong><span>laufen automatisch, bevor eine Änderung auf den Server kommt</span></div>
+        <div class="kpi"><strong>über 400 Quellen</strong><span>analysiert: verschachtelte Websites, jede mit eigenem Aufbau und eigenen Regeln für die Pflege der Inhalte</span></div>
+        <div class="kpi"><strong>ca. 500 Angebote</strong><span>automatisch ausgelesen, strukturiert und geprüft</span></div>
+        <div class="kpi"><strong>6 Kategorien</strong><span>von Lernen und Nachhilfe bis Bewegung und Sport, für 0 bis 20 Jahre</span></div>
+        <div class="kpi"><strong>über 1'000 Tests</strong><span>sichern Datenpipeline, Prüfregeln, Suche und Oberfläche bei jeder Änderung automatisch ab</span></div>
       </div>
     </section>
 
-    <section id="anwendung">
-      <h2>Suche und Redaktion: Funktionsweise und Screenshots</h2>
+    <section id="website">
+      <h2>Die Website: drei Wege zum passenden Bildungsangebot</h2>
+      <p class="section-lead">Eltern und Jugendliche suchen unterschiedlich: Die einen wissen genau, was sie brauchen, andere möchten sich zuerst orientieren. Die Website bietet deshalb drei Einstiege. Alle drei führen zu denselben strukturierten Daten und lassen sich frei kombinieren.</p>
+      <ol class="ways">
+        <li><h3>Suche in natürlicher Sprache</h3><p>Eine Anfrage wie «gratis Fussball für 10-Jährige in Oerlikon» wird von einem Sprachmodell in Filter übersetzt. Die erkannten Filter sind sichtbar und lassen sich einzeln entfernen. So bleibt nachvollziehbar, wie die Anfrage interpretiert wurde.</p></li>
+        <li><h3>Filter</h3><p>Die Angebote lassen sich nach Kategorie, Alter, Stadtkreis, Quartier, Kosten und weiteren Merkmalen eingrenzen (Facettensuche). Zu jedem Filterwert steht, wie viele Angebote er liefert.</p></li>
+        <li><h3>Wegweiser</h3><p>Vier kurze Fragen zu Zielgruppe, Thema, Ort und Kosten führen Schritt für Schritt zu einer passenden Auswahl. Der Wegweiser richtet sich an Personen, die noch keine konkrete Vorstellung haben.</p></li>
+      </ol>
+      <figure class="shots">
+        <div class="shots-row pair">
+          <a class="shot" href="assets/website.webp" target="_blank" rel="noopener">
+            <img src="assets/website.webp" width="1800" height="1350" loading="lazy" alt="Suchseite: Die Anfrage ist in die Filter Fussball, Bewegung und Sport, 10 Jahre, Oerlikon und Gratis übersetzt, darunter stehen die Filterspalte und ein passendes Angebot.">
+            <span class="shot-label">Suche und Filter</span>
+          </a>
+          <a class="shot" href="assets/wegweiser.webp" target="_blank" rel="noopener">
+            <img src="assets/wegweiser.webp" width="1800" height="1350" loading="lazy" alt="Wegweiser, Schritt 1 von 4: Auswahl der Altersgruppe von 0 bis 6 Jahren bis Für Eltern.">
+            <span class="shot-label">Wegweiser</span>
+          </a>
+        </div>
+        <figcaption>Links die Ergebnisseite mit den erkannten Filtern, rechts der erste Schritt des Wegweisers. Alle Screenshots zeigen Beispieldaten und lassen sich durch Anklicken vergrössern.</figcaption>
+      </figure>
+      <p class="below-table">Jedes Angebot hat eine Detailseite mit Kurzbeschreibung, Terminen, Kosten, Ort und Anmeldung. Sie verlinkt auf die Website des Anbieters, wo die verbindlichen Angaben stehen.</p>
+    </section>
+
+    <section id="redaktion">
+      <h2>Redaktion der Angebote: KI-gestützte Qualitätsprüfung</h2>
       <div class="demo">
         <div class="demo-text">
-          <p>Die <strong>Website</strong> ist für Eltern und Jugendliche. Man schreibt in normaler Sprache, was man sucht, etwa «gratis Fussball für 10-Jährige in Oerlikon». Über den Treffern steht, wie die Suche den Satz verstanden hat: Fussball, 10 Jahre, Oerlikon, gratis. Was nicht stimmt, klickt man weg. Wer noch keine genaue Idee hat, beantwortet im Wegweiser vier Fragen.</p>
-          <p>Die <strong>Redaktion</strong> sieht jedes neue Angebot, bevor es auf die Website kommt. Eine Ampel hilft beim Sortieren: Bei Grün spricht nichts gegen die Aufnahme, bei Gelb fehlt etwas oder ist unklar, bei Rot rät die KI ab. Die Begründung steht jeweils dabei, der Entscheid liegt beim Menschen.</p>
-          <p>Die eigentliche Kunst ist hier die Arbeitsteilung. Jede Website ist anders aufgebaut, dafür braucht es die Beweglichkeit des Sprachmodells. Auf Alter, Preis und Datum müssen sich Eltern aber verlassen können, dafür braucht es Regeln und Kontrolle. Bei einem frühen Abruf stand auf der Seite einer Früherziehung «von Geburt bis zum Kindergarteneintritt». Das Modell machte daraus «0 bis 20 Jahre». Seither muss jedes Alter im Text der Seite belegt sein, sonst wird es verworfen.</p>
-          <p class="small">Die Screenshots zeigen erfundene Beispieldaten.</p>
+          <p>Jedes neue Angebot durchläuft vor der Veröffentlichung einen mehrstufigen Prüfprozess:</p>
+          <ol class="plain">
+            <li><strong>Eingang.</strong> Die Pipeline übergibt das Angebot als strukturierten Datensatz. Fehlende Angaben und mögliche Dubletten sind bereits markiert.</li>
+            <li><strong>Empfehlung der KI.</strong> Das Sprachmodell beurteilt das Angebot anhand der Aufnahmekriterien. Es empfiehlt «aufnehmen», «unklar» oder «ablehnen», begründet jedes Kriterium und nennt die massgebende Regel.</li>
+            <li><strong>Kontrolle durch Regeln.</strong> Was sich eindeutig nachprüfen lässt, etwa Altersgrenzen, entscheidet der Programmcode. Er korrigiert das Modell, wo es von den Regeln abweicht.</li>
+            <li><strong>Entscheid.</strong> Eine Ampel sortiert die Angebote. Eindeutige Fälle lassen sich gesammelt erledigen. Der Mensch konzentriert sich auf die unvollständigen und strittigen.</li>
+          </ol>
+          <p>Der Mensch wirkt hier als Qualitäts-Gate (Human-in-the-Loop): Er stellt sicher, dass die Kriterien auch im Zweifelsfall sinngemäss angewendet werden. Da ein einzelner Fehlentscheid wenig Schaden anrichtet, kann die Automatisierung schrittweise ausgebaut werden.</p>
         </div>
         <figure class="shots">
-          <div class="shots-row">
-            <a class="shot shot-wide" href="assets/website.webp" target="_blank" rel="noopener">
-              <img src="assets/website.webp" width="1200" height="900" loading="lazy" alt="Website: Suche in Alltagssprache mit erkannten Filtern und einem passenden Angebot.">
-              <span class="shot-label">Website</span>
-            </a>
-            <a class="shot shot-wide" href="assets/redaktion.webp" target="_blank" rel="noopener">
-              <img src="assets/redaktion.webp" width="1200" height="900" loading="lazy" alt="Redaktion: Prüfliste mit Ampeln, Aufnahme-Empfehlung der KI und Begründung.">
-              <span class="shot-label">Redaktion</span>
-            </a>
-          </div>
-          <figcaption><strong>Website:</strong> Die Suche zeigt, wie sie die Anfrage verstanden hat. <strong>Redaktion:</strong> Prüfliste mit Ampel, links die Angebote, rechts die Empfehlung der KI mit Begründung. Zum Vergrössern anklicken.</figcaption>
+          <a class="shot" href="assets/redaktion.webp" target="_blank" rel="noopener">
+            <img src="assets/redaktion.webp" width="1800" height="1350" loading="lazy" alt="Prüfseite der Redaktion: links die Angebote mit Ampel, rechts die Empfehlung Ablehnen für eine Kinderkleiderbörse mit Begründung und Verweis auf Regel C5.">
+            <span class="shot-label">Prüfseite</span>
+          </a>
+          <figcaption>Links die Angebote mit Ampel, rechts die Empfehlung der KI mit Begründung pro Kriterium. Im Beispiel greift Regel C5: Reine Warenbörsen gehören nicht ins Register.</figcaption>
         </figure>
       </div>
-      <p class="notice"><strong>Hinweis:</strong> Website und Redaktion laufen auf einem eigenen Server, sind aber noch passwortgeschützt. Öffentlich werden sie erst, wenn der Testbetrieb und die rechtliche Kurzprüfung abgeschlossen sind. Auf dieser Seite und auf GitHub stehen keine abgeholten Angebotsdaten.</p>
+
+      <h3 class="sub">Warum das Auslesen anspruchsvoll ist</h3>
+      <p>Für einen Menschen ist ein Kursprogramm leicht zu lesen, für eine Maschine nicht. Preis und Adresse stehen oft erst auf einer Unterseite, Termine verbergen sich in aufklappbaren Listen, und Angaben wie «für die Mittelstufe» setzen Vorwissen voraus. Dazu kommt eine Eigenheit von Sprachmodellen: Fehlt eine Angabe, ergänzen sie gerne eine plausible (Halluzination).</p>
+      <p>Das System folgt deshalb dem Grundsatz <strong>«deterministisch, wo möglich, KI, wo nötig»</strong>. Das Sprachmodell versteht Texte und wägt ab. Programmcode wählt Seiten aus, erkennt Änderungen und prüft Fakten. Die Anweisungen an das Modell (Prompts), die Aufnahmekriterien und das Zusammenspiel mit den Regeln wurden in mehreren Runden anhand von Evaluationen (Evals) mit realen Angeboten verfeinert.</p>
+      <p class="notice"><strong>Betriebsstand:</strong> Website und Redaktion laufen auf einem eigenen Server und sind bis zum Abschluss von Testbetrieb und rechtlicher Kurzprüfung passwortgeschützt. Auf dieser Seite und auf GitHub sind keine abgerufenen Angebotsdaten veröffentlicht.</p>
     </section>
 
     <section id="ablauf">
-      <h2>Der Weg eines Angebots: vom Kursprogramm in die Suche</h2>
-      <p class="section-lead">Hier steckt der Kern des Systems. An einem erfundenen Comic-Kurs zeigt sich Schritt für Schritt, wann ein Sprachmodell aufgerufen wird, wann fester Programmcode entscheidet und wo ein Mensch das letzte Wort hat. Jeder Abruf wird mit Ergebnis, Tokens und Kosten protokolliert.</p>
+      <h2>Der Weg eines Angebots: von der Anbieter-Website in die Suche</h2>
+      <p class="section-lead">Ein fiktiver Comic-Kurs zeigt, wie aus dem Text einer Website ein geprüfter Datensatz wird. Die Kennzeichnung bei jedem Schritt sagt, ob Programmcode, ein Sprachmodell oder ein Mensch am Zug ist.</p>
       <ol class="steps">
-        <li><p><strong>Ein neuer Kurs steht im Netz.</strong> Ein Quartiertreff veröffentlicht auf seiner Website «Comic zeichnen für Kids». Die Website ist im Quellenregister eingetragen, mit der passenden Lesemethode und der Angabe, wie oft sie abgeholt wird. Während des Aufbaus starte ich die Läufe von Hand. Ein Hintergrunddienst für den täglichen Abruf ist gebaut und wird für den Betrieb eingeschaltet.</p></li>
-        <li><p><strong>Zuerst die Frage, ob das Programm lesen darf.</strong> Viele Websites legen in einer kleinen Textdatei fest, was automatische Programme abrufen dürfen (robots.txt). Sperrt sie den Abruf, endet der Lauf hier, auch wenn die Sperre nur KI-Programme nennt. Die Quelle kommt auf eine Nachfassliste, und die Redaktion entscheidet, ob sie den Anbieter anfragt.</p></li>
-        <li><p><strong>Vorsortieren und abholen, noch ohne KI.</strong> Bei grossen Websites sortiert Programmcode anhand des Seitenverzeichnisses (Sitemap) aus, was nicht in Frage kommt. Die übrigen Seiten holt er direkt ab. Baut sich eine Seite erst im Browser auf, steuert er einen Browser (Playwright), PDF- und Word-Programme liest Apache Tika. Von jedem Inhalt bleibt ein digitaler Fingerabdruck (Hash) gespeichert. Hat sich seit dem letzten Mal nichts geändert, ist der Lauf fertig, ohne Modellaufruf.</p></li>
-        <li><p><strong>Erster Modellaufruf: Das Angebot wird ausgelesen (Structured Outputs).</strong> Für häufige Seitenvorlagen gibt es feste Leseprogramme ohne KI (Adapter). Bei allen anderen Seiten bekommt ein günstiges Sprachmodell den bereinigten Text und füllt ein festes Formular aus: Titel, Alter, Termine, Ort, Kosten, Anmeldung. Stehen Preis oder Adresse erst auf der Detailseite, liest das System diese ebenfalls. Der Programmcode prüft das Formular (Pydantic), bevor es weitergeht.</p>
-          <div class="example"><span class="example-label">Vereinfachtes, erfundenes Beispiel</span>Seitentext: «Comic zeichnen für Kids, 9–12 J., Mi 14–16 Uhr, ab 15. Januar, 6 Nachmittage, CHF 60.–, Anmeldung online»<br>→ Titel: Comic zeichnen · Alter: 9–12 · Zeit: Mittwoch 14–16 Uhr, ab 15. Januar · Kosten: CHF 60 · Zugang: Anmeldung</div></li>
-        <li><p><strong>Fester Code prüft nach.</strong> Steht «9–12» wirklich auf der Seite? Findet der Code den Beleg nicht, verwirft er das Alter. Angaben wie «1.–3. Klasse» rechnet er nach einer festen Tabelle um. Persönliche Angaben, etwa die private Mailadresse einer Kursleiterin, entfernt er vor dem Speichern. Die Adresse schlägt er bei Swisstopo nach und ordnet sie dem Stadtkreis und dem Quartier zu.</p></li>
-        <li><p><strong>Zweiter Modellaufruf: Gehört das ins Register?</strong> Was hineinkommt, steht in einer Kriterienliste, die Programm und Sprachmodell gemeinsam verwenden. Eine Spielgruppe gehört dazu, ein Flohmarkt nicht. Das Modell beurteilt fünf Punkte, nämlich Anbieter, Kosten, Zielgruppe, Ort und Art des Angebots, und empfiehlt «aufnehmen», «unklar» oder «ablehnen», jeweils mit Begründung. Frühere Entscheide zu ähnlichen Fällen gehen als Vorlage mit. Ausserdem schreibt es eine kurze Beschreibung in eigenen Worten, die als KI-generiert markiert ist.</p></li>
-        <li><p><strong>Ein Mensch gibt frei (Human-in-the-Loop).</strong> Der Comic-Kurs erscheint auf der Prüfliste, mit Ampel und Begründung. Steht er auch auf einer anderen Website, meldet der Code eine mögliche Dublette. Die Redaktion ergänzt, gibt frei oder lehnt ab. Was sie von Hand ändert, überschreibt kein späterer Lauf, und abgelehnte Angebote merkt sich das System.</p></li>
-        <li><p><strong>Eine Familie sucht.</strong> Auf der Website übersetzt ein Sprachmodell den Suchsatz in Filter. Die Treffer selbst kommen aus der Datenbank, das Modell kann also keine Angebote erfinden. Ist es nicht erreichbar oder das Tagesbudget aufgebraucht, übernehmen feste Regeln.</p>
-          <div class="example"><span class="example-label">Beispiel</span>Anfrage: «gratis Fussball für 10-Jährige in Oerlikon»<br>→ Bereich: Bewegung und Sport · Stichwort: Fussball · Alter: 10 · Kosten: gratis · Quartier: Oerlikon</div></li>
+        <li><div><p><strong>Quelle verwalten</strong> <span class="who code">Programmcode</span></p><p>Jede Website ist im Quellenregister erfasst, zusammen mit Anbieter, Abrufmethode und Änderungshäufigkeit. Daraus ergibt sich, wann welche Quelle fällig ist. Ein Hintergrunddienst (Worker) für den täglichen Abruf ist umgesetzt und wird mit dem Regelbetrieb aktiviert.</p></div></li>
+        <li><div><p><strong>Zugriffsrechte prüfen</strong> <span class="who code">Programmcode</span></p><p>Vor jedem Abruf liest das System die robots.txt. In dieser Datei legt ein Anbieter fest, welche Bereiche seiner Website automatisiert gelesen werden dürfen. Untersagt sie den Zugriff, wird die Quelle nicht abgerufen und auf eine Liste zur Nachfrage beim Anbieter gesetzt.</p></div></li>
+        <li><div><p><strong>Seiten auswählen und abrufen</strong> <span class="who code">Programmcode</span></p><p>Bei umfangreichen Websites wertet das System das Seitenverzeichnis (Sitemap) aus und schliesst irrelevante Seiten anhand von Adresse, Schlagwörtern und Datum aus. Einfache Seiten werden direkt über HTTP geladen. Seiten, die ihren Inhalt erst mit JavaScript aufbauen, öffnet ein ferngesteuerter Browser (Playwright). Eine Prüfsumme (SHA-256-Hash) zeigt, ob sich der Inhalt seit dem letzten Abruf geändert hat. Nur neue und geänderte Inhalte werden weiterverarbeitet.</p></div></li>
+        <li><div><p><strong>Angaben extrahieren</strong> <span class="who llm">Sprachmodell</span></p><p>Der Seitentext wird von Navigation und Layout bereinigt und an das Sprachmodell übergeben, derzeit Kimi K2.6 von Moonshot AI. Mitgeliefert wird ein JSON-Schema, das Felder und Datentypen vorgibt (Structured Output). Das Modell liest die Übersicht und die verlinkten Detailseiten. Seine Antwort wird mit Pydantic gegen das Schema validiert. Ist sie ungültig, erhält das Modell die Fehlermeldung und korrigiert die Antwort einmal.</p>
+          <div class="io">
+            <div><span class="io-label">Eingabe: Text auf der Website</span><p>Comic zeichnen für Kids, 9–12 J. Mittwoch 14–16 Uhr, ab 13. Januar 2027, 6 Nachmittage. CHF 60.–, Anmeldung online.</p></div>
+            <div><span class="io-label">Ausgabe: strukturierter Datensatz</span>
+              <dl><dt>Titel</dt><dd>Comic zeichnen für Kids</dd><dt>Alter</dt><dd>von 9 bis 12</dd><dt>Beleg zum Alter</dt><dd>«9–12 J.»</dd><dt>Zeiten</dt><dd>Mittwoch 14–16 Uhr</dd><dt>Beginn</dt><dd>2027-01-13</dd><dt>Kosten</dt><dd>CHF 60.–</dd><dt>Zugang</dt><dd>Anmeldung online</dd><dt>Ort</dt><dd>leer, nicht angegeben</dd></dl></div>
+          </div>
+          <p class="io-note">Das Beispiel zeigt zwei Prinzipien: Zum Alter liefert das Modell den Wortlaut der Seite als Beleg mit. Und was nicht auf der Seite steht, bleibt leer.</p></div></li>
+        <li><div><p><strong>Fakten verifizieren und anreichern</strong> <span class="who code">Programmcode</span></p><p>Der Code sucht den Beleg im Originaltext. Kommt «9–12 J.» dort nicht vor, wird die Altersangabe verworfen. Schulstufen rechnet er nach einer festen Tabelle in Alter um, Adressen ordnet er über den Geodienst von Swisstopo einem Stadtkreis und Quartier zu. Persönliche Angaben, etwa die Mailadresse einer Kursleitung, entfernt er vor dem Speichern.</p></div></li>
+        <li><div><p><strong>Aufnahme beurteilen</strong> <span class="who llm">Sprachmodell</span> <span class="who code">Programmcode</span></p><p>In einem zweiten, getrennten Aufruf beurteilt das Modell, ob das Angebot ins Register gehört. Grundlage ist eine Liste nummerierter Kriterien, gegliedert in fünf Fragen: Anbieter, Kosten, Zielgruppe, Ort und Art des Angebots. Als Kontext erhält es die Angaben zum Anbieter, entschiedene Grenzfälle und frühere Ablehnungen. Das Modell verfasst auch die Kurzbeschreibung und ordnet das Angebot einer Kategorie zu.</p></div></li>
+        <li><div><p><strong>Freigeben</strong> <span class="who human">Mensch</span></p><p>Das Angebot erscheint mit Ampel, Empfehlung und Begründung auf der Prüfseite. Ähnliche Einträge werden als mögliche Dublette angezeigt. Nach der Freigabe ist der Comic-Kurs auf der Website auffindbar.</p></div></li>
+        <li><div><p><strong>Aktuell halten</strong> <span class="who code">Programmcode</span></p><p>Ändert der Anbieter später Preis oder Termine, entsteht ein Änderungsvorschlag. Abgelaufene Angebote werden ausgeblendet, defekte Links gemeldet. Liefert eine Website plötzlich weniger als die Hälfte der erwarteten Angebote, stoppt eine Schutzschaltung (Circuit Breaker) die Übernahme.</p></div></li>
+        <li><div><p><strong>Suchen und finden</strong> <span class="who llm">Sprachmodell</span> <span class="who code">Programmcode</span></p><p>Bei einer Anfrage in natürlicher Sprache übersetzt das Sprachmodell den Satz in dieselben Filter, die auch von Hand wählbar sind (Query Parsing). Es erhält dazu die gültigen Kategorien, Stadtkreise und Quartiere. Der Code verwirft Werte, die es nicht gibt, und stellt daraus die Datenbankabfrage zusammen. Das Modell liefert also nur Filter und keine Treffer, deshalb kann es keine Angebote erfinden. Antwortet es nicht rechtzeitig, übernimmt ein regelbasierter Parser.</p>
+          <div class="io">
+            <div><span class="io-label">Eingabe: Suchanfrage</span><p>gratis Fussball für 10-Jährige in Oerlikon</p></div>
+            <div><span class="io-label">Ausgabe: Filter für die Datenbank</span>
+              <dl><dt>Stichwort</dt><dd>Fussball</dd><dt>Kategorie</dt><dd>Bewegung und Sport</dd><dt>Alter</dt><dd>10</dd><dt>Quartier</dt><dd>Oerlikon</dd><dt>Kosten</dt><dd>gratis</dd></dl></div>
+          </div></div></li>
       </ol>
     </section>
 
-    <section id="ergebnisse">
-      <h2>Was das System heute kann</h2>
-      <p class="section-lead">Sechs Fähigkeiten und was dazu bisher gemessen ist, auch dort, wo es noch hapert. Ein <a href="https://github.com/BeatHutter/bildungsangebote-register/tree/main/code" target="_blank" rel="noopener">Auszug aus dem Code</a> liegt auf GitHub.</p>
+    <section id="lernen">
+      <h2>Selbstlernendes System: Jeder Entscheid verbessert den nächsten</h2>
+      <p class="section-lead">Das System soll mit jedem geprüften Angebot genauer erkennen, was ins Register gehört. Das Sprachmodell selbst wird dabei nicht trainiert. Das Wissen aus den Entscheiden liegt in der Datenbank und wird dem Modell bei der nächsten Beurteilung als Kontext mitgegeben (In-Context Learning). Es bleibt dadurch einsehbar, korrigierbar und unabhängig vom eingesetzten Modell.</p>
+      <div class="loop">
+        <div class="card"><h3>Ablehnungen</h3><p>Wird ein Angebot abgelehnt, speichert das System Begründung und Regelnummer. Dasselbe Angebot wird beim nächsten Abruf ohne Modellaufruf erkannt. Bei ähnlichen Angeboten dient der Fall dem Modell als Vergleich.</p></div>
+        <div class="card"><h3>Grenzfälle</h3><p>Strittige Fälle werden einmal grundsätzlich entschieden und als Präzedenzfall abgelegt. Das Modell erhält sie als Beispiele (Few-Shot Prompting), damit es vergleichbare Angebote gleich beurteilt.</p></div>
+        <div class="card"><h3>Wissen pro Anbieter</h3><p>Zu jedem Anbieter gibt es ein Profil mit Trägerschaft, Aufnahmebereich, Ausschlüssen und Hinweisen zum Lesen der Website. Es fliesst in die Extraktion und in die Beurteilung ein.</p></div>
+        <div class="card"><h3>Korrekturen</h3><p>Von Hand korrigierte Felder sind geschützt. Liefert die Website später einen anderen Wert, erscheint er als Vorschlag und überschreibt die Korrektur nicht.</p></div>
+      </div>
+      <p class="below-table">Ändert sich ein Kriterium, verlieren Ablehnungen, die darauf beruhen, automatisch ihre Wirkung. So lernt das System nicht aus überholten Entscheiden. <strong>Nächste Ausbaustufe:</strong> Das System leitet aus Kommentaren und Entscheiden selbst Regelvorschläge ab und misst pro Anbieter, wie oft KI und Mensch übereinstimmen. Ist die Übereinstimmung hoch genug, gelangen nur noch Ausnahmen zur manuellen Prüfung.</p>
+    </section>
+
+    <section id="funktionen">
+      <h2>Hauptfunktionen des Systems</h2>
+      <p class="section-lead">Sieben Funktionen tragen das System. Die Tabelle zeigt, worin jeweils die technische Schwierigkeit liegt und wie sie gelöst ist. Ein <a href="https://github.com/BeatHutter/bildungsangebote-register/tree/main/code" target="_blank" rel="noopener">Auszug aus dem Code</a> liegt auf GitHub.</p>
       <div class="table-wrap">
-        <table class="results two">
-          <thead><tr><th scope="col">Fähigkeit</th><th scope="col">Messung und Ergebnis</th></tr></thead>
+        <table class="results three">
+          <thead><tr><th scope="col">Funktion</th><th scope="col">Technische Herausforderung</th><th scope="col">Lösungsansatz</th></tr></thead>
           <tbody>
-            <tr><td><strong>Quellen abholen</strong><span>Verschiedene Websites lesen, Sperren beachten, Unverändertes überspringen</span></td><td data-label="Messung und Ergebnis">Erste Welle: 57 von 58 Quellen abgeholt, eine ausgelassen, weil ihre robots.txt KI-Programme sperrt. Bei unveränderten Seiten kein Modellaufruf</td></tr>
-            <tr><td><strong>Angebote vollständig lesen</strong><span>Die Übersicht und die verlinkten Detailseiten zusammen auswerten</span></td><td data-label="Messung und Ergebnis">11 Quellen im Vergleich: 71 statt 31 Angebote gefunden. Die Kosten fehlten vorher bei 10 von 31, danach bei 15 von 71</td></tr>
-            <tr><td><strong>Aufnahme beurteilen</strong><span>Empfehlung nach der Kriterienliste, mit Begründung</span></td><td data-label="Messung und Ergebnis">In Betrieb. Die Empfehlung ist nur ein Vorschlag, jedes der 439 Angebote im Register wurde von einem Menschen freigegeben</td></tr>
-            <tr><td><strong>Alter belegen</strong><span>Zahlen ohne Beleg im Seitentext werden verworfen</span></td><td data-label="Messung und Ergebnis">Prüfung im Code, mit automatischen Tests abgesichert. Eine Trefferquote ist noch nicht gemessen</td></tr>
-            <tr><td><strong>Termine übernehmen</strong><span>Auch aus Listen, die man auf der Seite erst aufklappen muss</span></td><td data-label="Messung und Ergebnis">Stichprobe von 9 Angeboten stimmt mit den Originalseiten überein. Bei einem späteren Abruf erfand das Modell bei 2 von 24 Angeboten Zwischentermine. Sie wurden vor der Freigabe gelöscht, eine Prüfung im Code gibt es dafür noch nicht</td></tr>
-            <tr><td><strong>Suchen in Alltagssprache</strong><span>Aus einem Satz werden Filter, die man einzeln wegklicken kann</span></td><td data-label="Messung und Ergebnis">Gebaut und getestet. Eine Messung mit 10 bis 20 echten Suchaufgaben folgt vor dem Testbetrieb</td></tr>
+            <tr><td><strong>Websites erschliessen</strong><span>Web Scraping</span></td><td data-label="Technische Herausforderung">Jede Website ist anders aufgebaut. Inhalte entstehen erst im Browser, stecken in aufklappbaren Elementen oder sind über viele Unterseiten verteilt.</td><td data-label="Lösungsansatz">Pro Quelle wird die einfachste taugliche Methode gewählt: fester Adapter, HTTP-Abruf oder Browser. Die Bereinigung bewahrt auch versteckte Inhalte wie Terminlisten.</td></tr>
+            <tr><td><strong>Daten strukturieren</strong><span>Structured Output</span></td><td data-label="Technische Herausforderung">Sprachmodelle liefern auch im JSON-Modus fehlende Felder, falsche Datentypen oder unzulässige Werte.</td><td data-label="Lösungsansatz">Das Schema ist Teil des Prompts, und jede Antwort wird dagegen validiert. Bei Fehlern folgt genau ein Korrekturversuch mit der Fehlermeldung, danach gilt der Abruf als fehlgeschlagen.</td></tr>
+            <tr><td><strong>Faktentreue sichern</strong><span>Grounding</span></td><td data-label="Technische Herausforderung">Ein gültiger Datensatz kann inhaltlich falsch sein. Plausibel erfundene Werte fallen bei einer reinen Formatprüfung nicht auf.</td><td data-label="Lösungsansatz">Leere Felder sind ausdrücklich erlaubt. Bei Alter und Zielgruppe verlangt das System ein wörtliches Zitat, das der Code im Seitentext wiederfinden muss. Termine kontrolliert vorerst der Mensch.</td></tr>
+            <tr><td><strong>Aufnahme beurteilen</strong><span>Klassifikation nach Kriterien</span></td><td data-label="Technische Herausforderung">Kriterien enthalten Ermessen und Ausnahmen. Ein Modell urteilt bei ähnlichen Fällen nicht von selbst einheitlich.</td><td data-label="Lösungsansatz">Eine zentrale, versionierte Kriterienliste gilt für Modell und Code. Das Urteil ist in fünf Einzelfragen zerlegt. Eine Ablehnung ohne Regelnummer wird zu «unklar» und geht an den Menschen.</td></tr>
+            <tr><td><strong>Änderungen verarbeiten</strong><span>Change Detection</span></td><td data-label="Technische Herausforderung">Wiederholte Abrufe dürfen keine Doppel erzeugen, keine Korrekturen überschreiben und bei einem Umbau der Website keine Angebote verlieren.</td><td data-label="Lösungsansatz">Prüfsummen auf Ebene der Seite und des einzelnen Angebots, geschützte Felder, Änderungsvorschläge und eine Schutzschaltung bei auffälligem Rückgang.</td></tr>
+            <tr><td><strong>Dubletten erkennen</strong><span>Entity Resolution</span></td><td data-label="Technische Herausforderung">Dasselbe Angebot steht auf mehreren Websites unter leicht anderem Titel. Umgekehrt gibt es gleichnamige Kurse an verschiedenen Standorten.</td><td data-label="Lösungsansatz">Ein Ähnlichkeitswert für die Titel wird mit Anbieter, Ort und Zeiten kombiniert. Unterschiedliche Standorte oder Zeiten schliessen eine Dublette aus. Die Quelle des Anbieters hat Vorrang.</td></tr>
+            <tr><td><strong>Anfragen verstehen</strong><span>Query Parsing</span></td><td data-label="Technische Herausforderung">Freie Formulierungen müssen auf ein festes Filtermodell passen, in kurzer Zeit und ohne erfundene Treffer.</td><td data-label="Lösungsansatz">Das Modell erzeugt nur Filter aus erlaubten Werten. Ein Zeitlimit, ein Zwischenspeicher und ein regelbasierter Ersatz halten die Suche verfügbar.</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="below-table"><strong>Eine wichtige Erkenntnis:</strong> Zwei Fragen im selben Modellaufruf können sich gegenseitig verfälschen. Eine Zeit lang sollte das Modell neben der Aufnahme auch besonders klare Fälle markieren. Von denselben 67 Angeboten lehnte es damit 21 ab, ohne die Zusatzfrage nur 6. Zuerst bekam die Zusatzfrage einen eigenen Aufruf, heute ersetzt sie die Ampel, die ohne zusätzlichen Modellaufruf auskommt.</p>
+
+      <div class="insights">
+        <div>
+          <h3>Erkenntnis 1: Structured Output löst das Formatproblem, nicht das Wahrheitsproblem</h3>
+          <p>Ein striktes Schema garantiert gültige Felder, erhöht aber den Druck auf das Modell, jedes Feld zu füllen. Zuverlässig wird die Extraktion durch drei Massnahmen zusammen: Leere Werte sind erlaubt, kritische Angaben brauchen ein wörtliches Zitat, und Code prüft dieses Zitat gegen die Quelle. Damit wird aus einer Halluzination ein leeres Feld, das sich ergänzen lässt.</p>
+        </div>
+        <div>
+          <h3>Erkenntnis 2: Beurteilungen gehören getrennt</h3>
+          <p>Werden zwei Beurteilungen im selben Prompt verlangt, färbt die eine auf die andere ab, auch wenn sie im Schema sauber getrennt sind. Der direkte Vergleich mit und ohne Zusatzaufgabe hat das für die Aufnahmeprüfung klar gezeigt. Extraktion, Aufnahmeprüfung und Suche haben deshalb je einen eigenen Aufruf, einen eigenen Prompt und ein eigenes Schema.</p>
+        </div>
+      </div>
+
+      <h3 class="sub">Qualitätssicherung: Tests und Evaluationen</h3>
+      <p><strong>Automatisierte Tests</strong> prüfen das deterministische Verhalten: ob gesperrte Websites ausgelassen, unbelegte Angaben verworfen, Personendaten entfernt und Suchanfragen richtig übersetzt werden. Die Antworten des Sprachmodells sind dabei simuliert, damit die Ergebnisse reproduzierbar bleiben. Nur bei fehlerfreiem Durchlauf wird eine neue Version ausgeliefert.</p>
+      <p><strong>Evaluationen (Evals)</strong> prüfen das Verhalten des Sprachmodells. Nach jeder Änderung an den Aufnahmekriterien beurteilt das Modell bereits entschiedene Angebote erneut. Die menschlichen Entscheide bilden den Referenzdatensatz, und der eigene frühere Entscheid wird dem Modell vorenthalten. Jede Abweichung wird mit Regelnummer und Begründung ausgewiesen und führt zu einer präziseren Formulierung der Kriterien oder zu einer zusätzlichen Regel im Code.</p>
     </section>
 
     <section id="grundsaetze">
-      <h2>Sicherheit und Governance in sieben Grundsätzen</h2>
-      <p class="section-lead">Diese Grundsätze legen fest, wie das System mit Quellen, Inhalten und Daten umgeht. Die meisten sind im Code umgesetzt. Vor dem öffentlichen Start der Website ist eine rechtliche Kurzprüfung vorgesehen.</p>
+      <h2>Sicherheit und Governance</h2>
+      <p class="section-lead">Fünf Grundsätze regeln den Umgang mit fremden Inhalten, Daten und KI-Ergebnissen. Eine rechtliche Kurzprüfung ist vor dem öffentlichen Start vorgesehen.</p>
       <ol class="principles">
-        <li><div><h3>Die robots.txt gilt</h3><p>Botsperren gemäss robots.txt werden respektiert, auch wenn sie nur KI-Crawler nennen. Cookie-Banner werden nur akzeptiert, wenn der öffentliche Inhalt sonst nicht erscheint, und das wird protokolliert.</p></div></li>
-        <li><div><h3>Fakten übernehmen, Texte selbst schreiben</h3><p>Übernommen werden Titel, Datum, Ort, Preis und Alter. Die Beschreibungen entstehen in eigenen Worten und sind als KI-generiert markiert. Jedes Angebot verlinkt auf die Seite des Anbieters, dort stehen die verbindlichen Angaben.</p></div></li>
-        <li><div><h3>Keine Personendaten im Register</h3><p>Persönliche Angaben werden entfernt, bevor ein Angebot gespeichert wird. Findet die Prüfung trotzdem noch welche, ist die Freigabe gesperrt.</p></div></li>
-        <li><div><h3>Human-in-the-Loop: Ein Mensch gibt frei</h3><p>Das System schlägt vor, die Redaktion entscheidet. Liefert eine Website später einen anderen Wert als den von Hand korrigierten, erscheint er als Vorschlag daneben.</p></div></li>
-        <li><div><h3>Deterministisch vor Sprachmodell</h3><p>Was feste Regeln zuverlässig erledigen, läuft ohne Sprachmodell: Seiten vorsortieren, Änderungen erkennen, Alter belegen, Dubletten melden. Das Modell kommt dort zum Einsatz, wo Sprache verstanden oder abgewogen werden muss.</p></div></li>
-        <li><div><h3>Kein stiller Datenverlust</h3><p>Baut ein Anbieter seine Website um und liefert plötzlich kaum noch Angebote, bleiben die veröffentlichten bestehen, bis die Redaktion entschieden hat.</p></div></li>
-        <li><div><h3>Ohne Konten und Tracking</h3><p>Die Website für Familien braucht keine Anmeldung und setzt weder Tracking-Cookies noch Analysedienste ein. Rückmeldungen sind anonym.</p></div></li>
+        <li><div><h3>Zugriff nur, wo er erlaubt ist</h3><p>Die robots.txt wird vor jedem Abruf ausgewertet und befolgt, auch wenn sie nur KI-Crawler ausschliesst. Bereiche mit Login oder Captcha werden nicht abgerufen. Zwischen den Abrufen liegt eine Mindestpause, um die Websites der Anbieter nicht zu belasten.</p></div></li>
+        <li><div><h3>Nachvollziehbare Herkunft</h3><p>Jedes Angebot ist mit seiner Quelle verknüpft und verlinkt auf die Seite des Anbieters. Ein Protokoll hält jeden Abruf fest, ein Entscheidungsregister jede Freigabe und jede Ablehnung mit Begründung.</p></div></li>
+        <li><div><h3>Faktentreue und Kennzeichnung</h3><p>Die Gewinnung der Fakten ist auf strenge Faktentreue ausgelegt: Titel, Termine, Ort und Preis stammen von der Website des Anbieters, fehlende Angaben bleiben leer. Die Kurzbeschreibung wird von der KI verfasst und ist auf der Website als automatisch erstellt gekennzeichnet.</p></div></li>
+        <li><div><h3>Datenschutz und Datensparsamkeit</h3><p>Das Register enthält keine Personendaten. Sie werden vor dem Speichern entfernt, und eine zweite Prüfung blockiert die Freigabe, falls noch welche vorhanden sind. Die Website kommt ohne Konten, Tracking und Analysedienste aus. Vor dem öffentlichen Start ist der Wechsel auf ein Sprachmodell mit Verarbeitung in der EU oder der Schweiz und ohne Speicherung der Anfragen vorgesehen.</p></div></li>
+        <li><div><h3>Schutz von System und Daten</h3><p>Der Zugang ist während des Aufbaus auf persönliche Logins beschränkt. Zugangsdaten liegen getrennt vom Code. Die Datenbank wird jede Nacht verschlüsselt an einem zweiten Ort gesichert. Schlägt eine Auslieferung fehl, stellt das System automatisch die vorherige Version wieder her.</p></div></li>
       </ol>
     </section>
 
     <section id="technik">
       <h2>Architektur und Tech-Stack</h2>
-      <p class="section-lead">Ein Angebot durchläuft sieben Schichten, von der Quelle bis zur Website. Betrieb, Protokoll und Datenschutz begleiten alle Schichten. Die Sprachmodelle laufen über externe Programmierschnittstellen, das System selbst auf einem eigenen Server.</p>
+      <p class="section-lead">Ein Angebot durchläuft sieben Schichten, von der Quelle bis zur Website. Betrieb, Protokollierung und Datenschutz wirken über alle Schichten hinweg. Das System läuft auf einem eigenen Server, die Sprachmodelle sind über Programmierschnittstellen (APIs) angebunden.</p>
       <div class="arch">
         <div class="arch-stack">
           <div class="layer">
-            <div class="layer-name">Quellen<small>über 400 geprüft</small></div>
-            <div class="chips"><span class="chip">Websites</span><span class="chip">Kurssoftware</span><span class="chip">PDF-Programme</span><span class="chip">Suche nach Übersichtsseiten</span><span class="chip plan">Feeds und Kalender</span><span class="chip plan">Selbsteintrag</span></div>
+            <div class="layer-name">Quellen<small>über 400 analysiert</small></div>
+            <div class="chips"><span class="chip">Websites</span><span class="chip">Quellenregister</span><span class="chip">Suche nach Übersichtsseiten</span><span class="chip plan">Feeds und Kalender</span><span class="chip plan">Selbsteintrag</span></div>
           </div>
           <div class="layer">
-            <div class="layer-name">Rechtsprüfung<small>vor jedem Abruf</small></div>
+            <div class="layer-name">Zugriffsprüfung<small>vor jedem Abruf</small></div>
             <div class="chips"><span class="chip gov">robots.txt</span><span class="chip gov">KI-Crawler-Sperren</span><span class="chip gov">Nachfassliste</span></div>
           </div>
           <div class="layer">
@@ -149,19 +211,19 @@
           </div>
           <div class="layer">
             <div class="layer-name">Extraktion<small>Fakten und Belege</small></div>
-            <div class="chips"><span class="chip">Sprachmodell mit Schema</span><span class="chip">Übersicht und Detailseiten</span><span class="chip">Adressen (Swisstopo)</span><span class="chip gov">Belegpflicht beim Alter</span><span class="chip gov">Personendaten entfernen</span></div>
+            <div class="chips"><span class="chip">Sprachmodell mit Schema (Structured Output)</span><span class="chip">Übersicht und Detailseiten</span><span class="chip">Adressen (Swisstopo)</span><span class="chip gov">Belegprüfung (Grounding)</span><span class="chip gov">Personendaten entfernen</span></div>
           </div>
           <div class="layer">
             <div class="layer-name">Prüfung<small>KI und Regeln</small></div>
-            <div class="chips"><span class="chip">Aufnahme-Empfehlung</span><span class="chip">Frühere Ablehnungen</span><span class="chip">Dublettenerkennung</span><span class="chip gov">Schutz vor Datenverlust</span></div>
+            <div class="chips"><span class="chip">Aufnahme-Empfehlung</span><span class="chip">Kriterienliste</span><span class="chip">Präzedenzfälle und Ablehnungen</span><span class="chip">Dublettenerkennung</span><span class="chip gov">Schutzschaltung (Circuit Breaker)</span></div>
           </div>
           <div class="layer">
             <div class="layer-name">Redaktion<small>Human-in-the-Loop</small></div>
-            <div class="chips"><span class="chip gov">Ampel und Freigabe</span><span class="chip gov">Feldsperren</span><span class="chip">Anbieter-Karten</span><span class="chip">Entscheidungsregister</span><span class="chip">Prüfnotizen</span></div>
+            <div class="chips"><span class="chip gov">Prüfseite mit Ampel</span><span class="chip gov">Geschützte Felder</span><span class="chip">Anbieter-Profile</span><span class="chip">Entscheidungsregister</span><span class="chip">Prüfnotizen</span></div>
           </div>
           <div class="layer">
             <div class="layer-name">Register und Website<small>Suche</small></div>
-            <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Suche in Alltagssprache</span><span class="chip">Filter</span><span class="chip">Wegweiser</span><span class="chip plan">Semantische Suche (pgvector)</span></div>
+            <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Suche in natürlicher Sprache</span><span class="chip">Filter</span><span class="chip">Wegweiser</span><span class="chip plan">Semantische Suche (pgvector)</span></div>
           </div>
         </div>
         <div class="arch-side">
@@ -181,11 +243,11 @@
       <dl class="stack">
         <div><dt>Backend</dt><dd>Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2, Alembic</dd></div>
         <div><dt>Abruf</dt><dd>httpx für einfache Seiten, Playwright für Seiten, die sich erst im Browser aufbauen, Apache Tika für PDF und Word</dd></div>
-        <div><dt>Sprachmodelle</dt><dd>Günstige Modelle über eine OpenAI-kompatible Schnittstelle, Anbieter austauschbar; Antworten nach festem Schema (Pydantic)</dd></div>
+        <div><dt>Sprachmodelle</dt><dd>Kimi K2.6 (Moonshot AI) für Extraktion, Beurteilung und Suche. Anbindung über eine OpenAI-kompatible Schnittstelle, darum ohne Codeänderung austauschbar, zum Beispiel gegen Gemini oder GPT</dd></div>
         <div><dt>Datenbank</dt><dd>PostgreSQL, Datenmodell angelehnt an Open Referral HSDS, einen offenen Standard für Verzeichnisse sozialer Angebote; semantische Suche mit pgvector geplant</dd></div>
-        <div><dt>Frontend</dt><dd>Next.js mit App Router, TypeScript, Tailwind CSS, Farben, Logo und Bilder als austauschbares Paket</dd></div>
+        <div><dt>Frontend</dt><dd>Next.js mit App Router, TypeScript, Tailwind CSS, Farben, Logo und Bilder als austauschbares Design-Paket</dd></div>
         <div><dt>Konfiguration</dt><dd>Bereiche, Kriterienliste, Wegweiser und Prompts liegen als Dateien getrennt vom Programm, damit sich derselbe Kern auch für andere Themen eignet</dd></div>
-        <div><dt>Tests</dt><dd>1'043 automatisch: pytest (841 Backend), Vitest (165 Frontend) und Bats (37 Betriebsskripte); Ruff für den Python-Code</dd></div>
+        <div><dt>Tests</dt><dd>über 1'000 automatisch: pytest (Backend), Vitest (Frontend) und Bats (Betriebsskripte); Ruff für den Python-Code</dd></div>
         <div><dt>Betrieb</dt><dd>Eigener Linux-Server mit Docker Compose hinter Traefik; Auslieferung über GitHub Actions, bei Fehlern automatisch zurück auf den vorherigen Stand; nächtliche verschlüsselte Sicherung mit restic nach Cloudflare R2</dd></div>
         <div><dt>Entwicklung</dt><dd>Claude Code und Google Antigravity, VS Code, Git und GitHub</dd></div>
       </dl>
@@ -198,10 +260,11 @@
           <p>Ich bin Beat Hutter aus dem Raum Zürich, mein Schwerpunkt sind Automation und KI. Rund zwanzig Jahre lang habe ich in Grossbanken gearbeitet, bei Credit Suisse und UBS: zu Beginn als Financial Controller in Planung und Management Reporting auf Gruppenstufe, danach als Business Analyst und Product Owner für grosse, unternehmenskritische Planungs- und Reportingsysteme der Finanzabteilung.</p>
           <p>Dabei habe ich den ganzen Lebenszyklus von Software begleitet: von der Strategie und der Auswahl der Anwendungsfälle über Prototyp, Design, Entwicklung und Test bis zur Einführung und zum Betrieb, für Aufbau (Change) ebenso wie für Betrieb (Run), nicht als Entwickler, sondern als Business Analyst und Requirements Engineer, als Brücke zwischen Fachbereich und Entwicklung.</p>
           <p>Seit 2024 beschäftige ich mich intensiv mit KI und Automation, auch mit Low- und No-Code-Werkzeugen, und habe mich in KI-Strategie, im Bau von Agenten und in AI Governance (AIGP) weitergebildet. In diesem Projekt kommt zusammen, was ich in meiner beruflichen Laufbahn und in der Arbeit mit KI gelernt habe: systematisches Testen und Kontrollieren, wie ich es aus Grossbanken kenne, verbunden mit den Möglichkeiten der generativen KI.</p>
-          <p>Den Anstoss gab meine Frau. Sie arbeitet für das Schulamt Zürich und hat gesehen, wie verzettelt die Angebote sind: hier ein Flyer, dort eine Website. Sie kennt die Kurse der Gemeinschaftszentren und einiger Stiftungen und hätte ihre Kundinnen und Kunden gern auf einen zentralen Ort verwiesen, an dem alles zu finden ist. Den gab es nicht, also schlug sie vor, daraus ein Projekt zu machen. Weil ich mich mit KI beschäftige und Projekte mit echtem Nutzen suche, habe ich die Herausforderung angenommen.</p>
+          <h3>Anstoss zum Projekt Bildungsregister</h3>
+          <p>Den Anstoss zu diesem Projekt gab meine Frau. Sie arbeitet für das Schulamt Zürich und erlebt dort, wie verstreut die Bildungsangebote sind. Einen zentralen Ort, auf den sie ihre Kundinnen und Kunden verweisen könnte, gab es nicht. Das Bildungsregister soll diese Lücke schliessen. Für mich verbindet es einen konkreten Nutzen für Familien mit einer anspruchsvollen KI-Aufgabe: aus uneinheitlichen Websites verlässliche, strukturierte Daten zu gewinnen.</p>
           <h3>Meine Arbeitsweise</h3>
-          <p>Richtung, Entscheide und Tests liegen bei mir. Vor jedem Baustein steht eine Spezifikation, die ich freigebe, dann folgen Plan, Tests und Umsetzung. Grundsatzfragen werden vorher entschieden und mit Begründung festgehalten. Code und Tests entstehen abwechselnd mit Claude Code und Google Antigravity.</p>
-          <p>Das Projekt ist in Etappen gewachsen: Analyse der Quellen, Abholen und Auslesen, Redaktion, Website, Betrieb auf dem eigenen Server und zuletzt die Gemeinschaftszentren als erster grosser Anbieter. Als Nächstes folgen die Angebote der Stadt Zürich und danach ein Testbetrieb, noch ohne Publikum. Auf GitHub stehen Dokumentation, Architektur und ein Auszug aus dem Code.</p>
+          <p>Ich verantworte Anforderungen, Architekturentscheide, Aufnahmekriterien und Abnahme. Entwickelt wird spezifikationsgetrieben (Spec-Driven Development): Jeder Baustein beginnt mit einer Spezifikation und einem Umsetzungsplan, die ich freigebe. Die Umsetzung erfolgt testgetrieben mit den KI-Entwicklungswerkzeugen Claude Code und Google Antigravity. Grundlegende Entscheide sind mit Begründung dokumentiert (Architecture Decision Records).</p>
+          <p>Als Nächstes kommen die Angebote der Stadt Zürich dazu, danach folgt ein geschlossener Testbetrieb. Dokumentation, Architektur und ein Auszug aus dem Code sind auf GitHub öffentlich.</p>
           <div class="actions">
             <a class="btn primary" href="https://www.linkedin.com/in/beat-hutter-2687414b/" target="_blank" rel="noopener"><svg class="in" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>Profil auf LinkedIn</a>
           </div>
