@@ -24,7 +24,7 @@ For the pilot, more than 400 sources were reviewed and each was assigned a colle
 
 ## AI capabilities and guardrails
 
-The project page summarises this in [Where AI works – and where code keeps it in check](https://bildungsangebote.bh-automation.cloud/en/#ai).
+The project page explains this with an [example, step by step](https://bildungsangebote.bh-automation.cloud/en/#flow); the measurements so far are under [What the system can do today](https://bildungsangebote.bh-automation.cloud/en/#results).
 
 - **Two-stage extraction.** Beyond the overview page, the pipeline fetches linked detail pages, keeps the article header and reads collapsible date popovers (`data-content`). Separate run-period fields (`from`/`to`) and a strict Pydantic schema keep dates clean. Dates are only taken over when they appear on the page, and never calculated from rules.
 - **AI inclusion check with reference cases.** The model checks each offering against five inclusion questions and incorporates decided borderline cases as references. The result is a recommendation (include, unclear or exclude) with reasoning per criterion.
@@ -64,7 +64,7 @@ flowchart LR
 5. **Context, inclusion check and memory:** The model uses scrubbed provider context, decided borderline cases and rejection memory, assesses the five inclusion questions and writes a short description in its own words.
 6. **Editorial review and website:** Editors see traffic light, recommendation and reason, lock manual edits and approve. The website is server-side rendered with a replaceable brand package, without accounts and without tracking.
 
-A background worker runs the collection, the expiry check and the link check every day.
+A background worker for daily collection, expiry checks and link checks is built. While the register is being built up, runs are still started by hand.
 
 ## Status
 
@@ -97,8 +97,8 @@ The core is separate from the topic configuration. Domains, inclusion rule, scho
 
 The principles are described in more detail on the [project page](https://bildungsangebote.bh-automation.cloud/en/#principles):
 
-- **robots.txt applies.** A block that only targets AI crawlers is respected too. Logins, captchas and bot checks are never bypassed.
-- **Take the facts, write the text.** Dates are only taken over when they appear on the page, and never calculated from rules. Descriptions are written in original words and marked as AI-generated.
+- **robots.txt applies.** Bot blocks set out in robots.txt are respected, even if they only name AI crawlers.
+- **Take the facts, write the text.** Dates are only taken over when they appear on the page, and not calculated from rules. This is the instruction to the language model; there is no check in code for it yet, so the editors verify it. Descriptions are written in original words and marked as AI-generated.
 - **No personal data.** It is removed before anything is stored, and approval of an offering containing personal data is blocked.
 - **A person approves.** The pipeline proposes, the editors decide.
 - **AI only where needed.** Fixed adapters, sitemap prefilters and hash comparison first, a daily budget as a hard limit.

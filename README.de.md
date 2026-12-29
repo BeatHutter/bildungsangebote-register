@@ -24,7 +24,7 @@ Für den Pilot wurden über 400 Quellen geprüft und je einer Abholmethode zugeo
 
 ## KI-Funktionen und Leitplanken
 
-Den kompakten Überblick zeigt die Projektseite im Abschnitt [Wo KI arbeitet – und wo Code sie bremst](https://bildungsangebote.bh-automation.cloud/#ki).
+Den kompakten Überblick zeigt die Projektseite an einem [Beispiel Schritt für Schritt](https://bildungsangebote.bh-automation.cloud/#ablauf), die bisherigen Messwerte stehen unter [Was das System heute kann](https://bildungsangebote.bh-automation.cloud/#ergebnisse).
 
 - **Zweistufige Extraktion.** Zur Übersicht lädt die Pipeline verlinkte Detailseiten nach, behält den Artikelkopf und liest aufklappbare Terminlisten (`data-content`). Getrennte Laufzeitfelder (`von`/`bis`) und ein strenges Pydantic-Schema halten Termine sauber. Termine werden nur übernommen, wenn sie auf der Seite stehen, und nie aus Regeln berechnet.
 - **KI-Aufnahmeprüfung mit Grenzfällen.** Das Modell prüft jedes Angebot einzeln gegen fünf Aufnahmefragen und bezieht entschiedene Grenzfälle als Vorlage ein. Ergebnis ist eine Empfehlung (aufnehmen, unklar oder ablehnen) mit Begründung pro Kriterium.
@@ -64,7 +64,7 @@ flowchart LR
 5. **Kontext, Aufnahmeprüfung und Gedächtnis:** Das Modell nutzt den bereinigten Anbieter-Kontext, entschiedene Grenzfälle und das Ablehnungsgedächtnis, bewertet die fünf Aufnahmefragen und schreibt eine Kurzbeschreibung in eigenen Worten.
 6. **Redaktion und Website:** Die Redaktion sieht Ampel, Empfehlung und Grund, sperrt Handkorrekturen und gibt frei. Die Website liefert das Ergebnis server-seitig gerendert im austauschbaren Brand-Paket, ohne Konten und ohne Tracking.
 
-Ein Hintergrunddienst führt die Abholläufe, die Ablaufprüfung und die Linkprüfung täglich aus.
+Ein Hintergrunddienst für den täglichen Abruf, die Ablaufprüfung und die Linkprüfung ist gebaut. Während des Aufbaus werden die Läufe noch von Hand gestartet.
 
 ## Stand
 
@@ -97,8 +97,8 @@ Der Kern ist von der Themen-Konfiguration getrennt. Bereiche, Aufnahmeregel, Sch
 
 Die Grundsätze sind auf der [Projektseite](https://bildungsangebote.bh-automation.cloud/#grundsaetze) ausführlicher beschrieben:
 
-- **Die robots.txt gilt.** Auch eine Sperre nur für KI-Crawler wird befolgt. Logins, Captchas und Bot-Prüfungen werden nicht umgangen.
-- **Fakten übernehmen, Texte selbst schreiben.** Termine werden nur übernommen, wenn sie auf der Seite stehen, und nie aus Regeln berechnet. Beschreibungen entstehen in eigenen Worten und sind als KI-generiert markiert.
+- **Die robots.txt gilt.** Botsperren gemäss robots.txt werden respektiert, auch wenn sie nur KI-Crawler nennen.
+- **Fakten übernehmen, Texte selbst schreiben.** Termine werden nur übernommen, wenn sie auf der Seite stehen, und nicht aus Regeln berechnet. So lautet die Anweisung an das Sprachmodell; eine Prüfung im Code gibt es dafür noch nicht, die Kontrolle liegt bei der Redaktion. Beschreibungen entstehen in eigenen Worten und sind als KI-generiert markiert.
 - **Keine Personendaten.** Sie werden entfernt, bevor etwas gespeichert wird, und eine Freigabe mit Personendaten ist gesperrt.
 - **Ein Mensch gibt frei.** Die Pipeline schlägt vor, die Redaktion entscheidet.
 - **KI nur, wo sie nötig ist.** Feste Adapter, Sitemap-Vorfilter und Hash-Vergleich zuerst, Tagesbudget als harte Grenze.

@@ -4,7 +4,7 @@
 
 ## Overview
 
-The system has three parts: a collection pipeline, an editorial interface and a public website. All three share one PostgreSQL database on a dedicated Linux server. A background worker runs the pipeline every day.
+The system has three parts: a collection pipeline, an editorial interface and a public website. All three share one PostgreSQL database on a dedicated Linux server. A background worker for daily runs is built; while the register is being built up, runs are still started by hand.
 
 ```mermaid
 flowchart TB
@@ -49,7 +49,7 @@ Domains, inclusion rule, school levels, guide questions and prompts live in conf
 
 ## Background worker and deployment
 
-A lightweight Python worker runs once a day in the Europe/Zurich time zone: collect due sources, check expired dates and long-running offerings, check links. A file lock prevents overlapping runs. Each job runs in isolation, so a budget stop in collection does not block the expiry check.
+A lightweight Python worker is designed to run once a day in the Europe/Zurich time zone (not switched on yet): collect due sources, check expired dates and long-running offerings, check links. A file lock prevents overlapping runs. Each job runs in isolation, so a budget stop in collection does not block the expiry check.
 
 The production stack runs as six Docker Compose containers behind Traefik (frontend, backend, worker, PostgreSQL, Apache Tika, backup). GitHub Actions builds and tests images, publishes them to GHCR and deploys via SSH with a pre-deploy backup, database migration, health check and automatic rollback on failure. Nightly encrypted `restic` backups go to Cloudflare R2.
 
@@ -59,7 +59,7 @@ The production stack runs as six Docker Compose containers behind Traefik (front
 
 ### Überblick
 
-Das System hat drei Teile: eine Abhol-Pipeline, eine Redaktionsoberfläche und eine öffentliche Website. Alle drei teilen sich eine PostgreSQL-Datenbank auf einem eigenen Linux-Server. Ein Hintergrunddienst startet die Pipeline täglich.
+Das System hat drei Teile: eine Abhol-Pipeline, eine Redaktionsoberfläche und eine öffentliche Website. Alle drei teilen sich eine PostgreSQL-Datenbank auf einem eigenen Linux-Server. Ein Hintergrunddienst für den täglichen Betrieb ist gebaut, während des Aufbaus werden die Läufe noch von Hand gestartet.
 
 ### Schichten
 
@@ -87,6 +87,6 @@ Bereiche, Aufnahmeregel, Schulstufen, Wegweiser-Fragen und Prompts liegen in Kon
 
 ### Hintergrunddienst und Auslieferung
 
-Ein schlanker Python-Dienst läuft einmal täglich in der Zeitzone Europe/Zurich: fällige Quellen abholen, abgelaufene Termine und Dauerangebote prüfen, Links prüfen. Eine Dateisperre verhindert überlappende Läufe. Jede Aufgabe läuft für sich, ein Budgetstopp beim Abholen blockiert also die Ablaufprüfung nicht.
+Ein schlanker Python-Dienst ist für einen Lauf pro Tag in der Zeitzone Europe/Zurich gebaut (noch nicht eingeschaltet): fällige Quellen abholen, abgelaufene Termine und Dauerangebote prüfen, Links prüfen. Eine Dateisperre verhindert überlappende Läufe. Jede Aufgabe läuft für sich, ein Budgetstopp beim Abholen blockiert also die Ablaufprüfung nicht.
 
 Der Betrieb läuft als sechs Docker-Compose-Container hinter Traefik (Frontend, Backend, Worker, PostgreSQL, Apache Tika, Backup). GitHub Actions baut und testet Images, legt sie in GHCR ab und spielt sie per SSH aus – mit Sicherung davor, Datenbankmigration, Gesundheitsprüfung und automatischem Rückfall bei Fehlern. Nächtliche verschlüsselte `restic`-Sicherungen gehen nach Cloudflare R2.

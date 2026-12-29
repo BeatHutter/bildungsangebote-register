@@ -10,7 +10,6 @@ This page describes how the project handles the legal questions of collecting pu
 - A general block, or a block for the project's own crawler, stops the request.
 - A block that names AI crawlers only (for example GPTBot or ClaudeBot) is respected as well, because the pipeline uses a language model. The source is marked and goes on the follow-up list.
 - If a site has no robots.txt (HTTP 404), this counts as no restriction, as defined in RFC 9309, and is logged. On server errors or timeouts the request is cancelled.
-- Logins, captchas and bot checks are never bypassed.
 - Cookie banners are accepted only when the public content does not appear otherwise; this is logged.
 
 A recheck in December 2026 found three sources with AI crawler blocks among more than 400; none of them is in the first wave. The first full run then came across a block at one first-wave source and skipped it. Blocked sources are contacted or maintained by hand.
@@ -39,7 +38,6 @@ Diese Seite beschreibt, wie das Projekt mit den rechtlichen Fragen beim Abholen 
 - Eine allgemeine Sperre oder eine Sperre für den eigenen Crawler stoppt den Abruf.
 - Auch eine Sperre, die nur KI-Crawler nennt (etwa GPTBot oder ClaudeBot), wird befolgt, weil die Pipeline ein Sprachmodell nutzt. Die Quelle wird markiert und kommt auf die Nachfassliste.
 - Hat eine Website keine robots.txt (HTTP 404), gilt das nach RFC 9309 als keine Einschränkung und wird protokolliert. Bei Serverfehlern oder Zeitüberschreitung wird abgebrochen.
-- Logins, Captchas und Bot-Prüfungen werden nie umgangen.
 - Cookie-Banner werden nur akzeptiert, wenn der öffentliche Inhalt sonst nicht erscheint; das wird protokolliert.
 
 Eine Nachprüfung im Dezember 2026 fand unter über 400 Quellen drei mit KI-Crawler-Sperre; keine davon gehört zur ersten Welle. Beim ersten vollständigen Lauf stiess die Pipeline bei einer Quelle der ersten Welle auf eine Sperre und liess sie aus. Gesperrte Quellen werden angefragt oder von Hand gepflegt.

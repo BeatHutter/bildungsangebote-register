@@ -33,7 +33,7 @@ The cleaned main content of a page is hashed with SHA-256 before any call to a l
 
 The pipeline cleans HTML while preserving article headers and reading collapsible date popovers (`data-content`, `data-bs-content`). Beyond the overview page it fetches linked detail pages within the same website or subdomain up to a configurable limit. The language model receives cleaned text, never raw HTML, and its answer must match a strict Pydantic schema (with one repair attempt).
 
-Separate `valid_from` and `valid_to` fields capture run periods of recurring offerings. Dates are only taken over when explicitly listed on the page; they are never calculated from schedule rules such as "every Thursday outside school holidays".
+Separate `valid_from` and `valid_to` fields capture run periods of recurring offerings. Dates are only taken over when explicitly listed on the page; the language model is instructed not to calculate them from schedule rules such as "every Thursday outside school holidays". There is no check in code for this yet, so the editors verify the dates.
 
 Personal email addresses and similar details are removed from the result before anything is stored; the fixed adapters remove them even earlier, while parsing. Descriptions are written by the model in original words and flagged as AI-generated.
 
@@ -94,7 +94,7 @@ Der bereinigte Hauptinhalt einer Seite wird vor jedem Aufruf eines Sprachmodells
 
 Beim Bereinigen von HTML bleiben Artikelköpfe erhalten, und aufklappbare Terminlisten (`data-content`, `data-bs-content`) werden ausgelesen. Über die Übersichtsseite hinaus lädt die Pipeline verlinkte Detailseiten derselben Website oder Subdomain bis zu einem einstellbaren Limit nach. Das Sprachmodell erhält nur bereinigten Text, nie rohes HTML; seine Antwort muss einem strengen Pydantic-Schema entsprechen (mit einem Reparaturversuch).
 
-Getrennte Felder `valid_from` und `valid_to` erfassen Laufzeiten wiederkehrender Angebote. Termine werden nur übernommen, wenn sie ausdrücklich auf der Seite stehen; sie werden nie aus Regeln wie «jeden Donnerstag ausser Schulferien» berechnet.
+Getrennte Felder `valid_from` und `valid_to` erfassen Laufzeiten wiederkehrender Angebote. Termine werden nur übernommen, wenn sie ausdrücklich auf der Seite stehen; das Sprachmodell ist angewiesen, sie nicht aus Regeln wie «jeden Donnerstag ausser Schulferien» zu berechnen. Eine Prüfung im Code gibt es dafür noch nicht, die Redaktion kontrolliert die Termine.
 
 Persönliche Mailadressen und ähnliche Angaben werden vor dem Speichern entfernt; die festen Adapter entfernen sie schon beim Auslesen. Beschreibungen schreibt das Modell in eigenen Worten, sie sind als KI-generiert markiert.
 

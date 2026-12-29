@@ -4,6 +4,13 @@ Alle wesentlichen Änderungen an diesem Repository. Das Format folgt [Keep a Cha
 
 ## [Unreleased]
 
+### Geändert
+
+- Projektseite (DE und EN) sprachlich und im Aufbau an die Seiten Enterprise AI Lab und Museum-RAG angeglichen: ein durchgehendes Beispiel, Fachbegriffe erklärt, Tabelle mit Messwerten statt der KI-Karten.
+- Projektseite: Anstoss zum Projekt und Aufwand (rund 60 Stunden) ergänzt.
+- Umgang mit robots.txt einheitlich formuliert: Botsperren gemäss robots.txt werden respektiert.
+- Berichtigt: Der tägliche Hintergrunddienst ist gebaut, aber noch nicht eingeschaltet. Bei Terminen gibt es noch keine Prüfung im Code, dass sie auf der Seite stehen.
+
 ## [0.3.0] – 2026-12-29
 
 ### Geändert
