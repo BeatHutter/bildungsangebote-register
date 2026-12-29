@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](README.de.md)
 
-A central register and website for education offerings for children, young people and their parents. An AI reads the providers' websites and, combined with deterministic rules, fills a structured database. It can be searched with filters, through a guided search or in natural language. The pilot area is the city of Zurich, later the whole canton.
+A central register and website for education offerings for children, young people and their parents. An AI reads the providers' websites and, combined with deterministic rules, fills a structured database. It can be searched with filters, through a guided search or in natural language. The pilot area is the city of Zurich.
 
 > **Work in progress (29 Dec 2026).** The pipeline, editorial interface and website run password-protected with PostgreSQL on a dedicated Linux server, with automated deployment and nightly encrypted backup. The public website for families follows next. This repository contains the documentation, the project page and a [code excerpt](code/) that runs on its own.
 

@@ -2,7 +2,7 @@
 
 [English](README.md) · **Deutsch**
 
-Zentrales Register und Website für Bildungsangebote für Kinder, Jugendliche und deren Eltern. Eine KI liest die Websites der Anbieter und füllt, kombiniert mit deterministischen Regeln, eine strukturierte Datenbank. Diese lässt sich mit Filtern, über einen Wegweiser oder in natürlicher Sprache durchsuchen. Pilotgebiet ist die Stadt Zürich, später der ganze Kanton.
+Zentrales Register und Website für Bildungsangebote für Kinder, Jugendliche und deren Eltern. Eine KI liest die Websites der Anbieter und füllt, kombiniert mit deterministischen Regeln, eine strukturierte Datenbank. Diese lässt sich mit Filtern, über einen Wegweiser oder in natürlicher Sprache durchsuchen. Pilotgebiet ist die Stadt Zürich.
 
 > **Work in Progress (29.12.2026).** Pipeline, Redaktion und Website laufen passwortgeschützt mit PostgreSQL auf einem eigenen Linux-Server, inklusive automatischer Auslieferung und nächtlicher verschlüsselter Sicherung. Die öffentliche Website für Familien folgt. Dieses Repository enthält die Dokumentation, die Projektseite und einen [Code-Auszug](code/README.md#deutsch), der für sich allein läuft.
 
