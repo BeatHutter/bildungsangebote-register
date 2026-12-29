@@ -221,6 +221,15 @@ h3 { font-size: 18px; margin: 0 0 6px; }
 .example { margin: 10px 0 2px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); font-size: 14.5px; line-height: 1.6; color: var(--fg); }
 .example-label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 2px; }
 
+/* ---------- KI-Architektur (zweispaltiges Karten-Grid) ---------- */
+.ai-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+.ai-grid .card { display: flex; flex-direction: column; }
+.ai-grid .card h3 { margin: 0 0 8px; }
+.ai-tag {
+  align-self: flex-start; font-size: 12.5px; font-weight: 600; color: var(--petrol-800);
+  background: var(--petrol-100); border-radius: 999px; padding: 3px 10px; margin-bottom: 10px;
+}
+
 /* ---------- Ergebnisse ---------- */
 .table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
 table.results { width: 100%; border-collapse: collapse; font-size: 15.5px; }
@@ -339,6 +348,7 @@ footer.bottom a:hover { color: var(--petrol-800); }
   .brand::after { width: 40px; }
   .shots-row { grid-template-columns: 1fr; }
   .shot-phone { max-width: 200px; justify-self: center; }
+  .ai-grid { grid-template-columns: 1fr; }
   /* Tabelle wird zu Karten: jede Zelle mit ihrer Bezeichnung */
   .results thead { display: none; }
   .results, .results tbody, .results tr, .results td { display: block; width: 100%; }
@@ -360,6 +370,7 @@ footer.bottom a:hover { color: var(--petrol-800); }
 @media (max-width: 560px) {
   .layer { grid-template-columns: 1fr; gap: 8px; }
   .kpis { grid-template-columns: 1fr; }
+  .ai-grid { grid-template-columns: 1fr; }
   .stack > div { grid-template-columns: 1fr; gap: 2px; }
   .chip { white-space: normal; }
   .btn { width: 100%; justify-content: center; }

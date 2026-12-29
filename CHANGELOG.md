@@ -4,6 +4,15 @@ Alle wesentlichen Änderungen an diesem Repository. Das Format folgt [Keep a Cha
 
 ## [Unreleased]
 
+## [0.3.0] – 2026-12-29
+
+### Geändert
+
+- Projektseite (DE und EN): neuer zweispaltiger Abschnitt zur KI-Architektur (zweistufige Extraktion, KI-Aufnahmeprüfung, isolierter Zweit-Prompt mit Ablösung durch die Ampel, Belegpflicht gegen Halluzinationen, Sitemap-Vorfilter und Gedächtnis, Suche in Alltagssprache).
+- Neue Demo-Screenshots für Website (neues Brand-Paket mit erkannten Filtern) und Redaktion (Ampeln, KI-Aufnahme-Empfehlung und Begründung).
+- READMEs, Architektur-, Pipeline-, Entscheidungs- und Datenschutzdokumente: Stand 29.12.2026, containerisierter Betrieb auf eigenem Linux-Server mit PostgreSQL, CI/CD-Rückfall und R2-Backup, vierstufiges Datenmodell, vier neue Designentscheide (13–16) und 1'043 automatische Tests.
+- Tech-Stack «Entwicklung» ohne Modell-Versionsnummer formuliert.
+
 ## [0.2.0] – 2026-12-15
 
 ### Hinzugefügt

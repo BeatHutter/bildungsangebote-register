@@ -25,7 +25,7 @@ The register contains no personal data. Personal email addresses and similar det
 
 ## Language model providers
 
-During development, low-cost models from interchangeable providers are used for extraction, which only processes public web content. Before the everyday-language search goes public, it will switch to a provider with processing in the EU or Switzerland and no data retention, and search queries will not be logged.
+During internal, password-protected operation, low-cost models from interchangeable providers are used for extraction, which only processes public web content. Before the everyday-language search goes public, it will switch to a provider with processing in the EU or Switzerland and no data retention, and search queries will not be logged.
 
 ---
 
@@ -54,4 +54,4 @@ Das Register enthält keine Personendaten. Persönliche Mailadressen und ähnlic
 
 ### Anbieter der Sprachmodelle
 
-In der Entwicklung werden für die Extraktion günstige Modelle austauschbarer Anbieter genutzt; dabei werden nur öffentliche Webinhalte verarbeitet. Bevor die Suche in Alltagssprache öffentlich wird, wechselt sie zu einem Anbieter mit Verarbeitung in der EU oder der Schweiz ohne Datenspeicherung, und Suchanfragen werden nicht protokolliert.
+Im internen, passwortgeschützten Betrieb werden für die Extraktion günstige Modelle austauschbarer Anbieter genutzt; dabei werden nur öffentliche Webinhalte verarbeitet. Bevor die Suche in Alltagssprache öffentlich wird, wechselt sie zu einem Anbieter mit Verarbeitung in der EU oder der Schweiz ohne Datenspeicherung, und Suchanfragen werden nicht protokolliert.
